@@ -74668,5 +74668,250 @@
     "p": "/ˌriːkənˈfɪɡərɪŋ/",
     "t": "重新配置（现在分词）",
     "en": "arranging or configuring again"
+  },
+  "genocides": {
+    "p": "/ˈdʒenəsaɪdz/",
+    "t": "种族灭绝（复数）",
+    "en": "the deliberate killing of a whole people or nation"
+  },
+  "clothes": {
+    "p": "/kləʊðz/",
+    "t": "衣服",
+    "en": "garments worn on the body"
+  },
+  "sourced": {
+    "p": "/sɔːst/",
+    "t": "获取的；有来源的",
+    "en": "obtained from a particular origin"
+  },
+  "indictment": {
+    "p": "/ɪnˈdaɪtmənt/",
+    "t": "起诉；控诉",
+    "en": "a formal charge or accusation"
+  },
+  "horrific": {
+    "p": "/həˈrɪfɪk/",
+    "t": "可怕的",
+    "en": "causing horror; dreadful"
+  },
+  "handy": {
+    "p": "/ˈhændi/",
+    "t": "方便的；手边的",
+    "en": "convenient or useful"
+  },
+  "slogan": {
+    "p": "/ˈsləʊɡən/",
+    "t": "口号；标语",
+    "en": "a short catchy phrase used in advertising or politics"
+  },
+  "backdrop": {
+    "p": "/ˈbækdrɒp/",
+    "t": "背景",
+    "en": "the setting or background of an event"
+  },
+  "capitalism": {
+    "p": "/ˈkæpɪtəlɪzəm/",
+    "t": "资本主义",
+    "en": "an economic system based on private ownership and profit"
+  },
+  "theorists": {
+    "p": "/ˈθɪərɪsts/",
+    "t": "理论家（复数）",
+    "en": "people who develop or study theories"
+  },
+  "anarchocommunist": {
+    "p": "/ˌænəkəʊˈkɒmjʊnɪst/",
+    "t": "无政府共产主义者",
+    "en": "a supporter of anarchist communism"
+  },
+  "enables": {
+    "p": "/ɪˈneɪblz/",
+    "t": "使能够",
+    "en": "makes possible or gives the ability to"
+  },
+  "hierarchical": {
+    "p": "/ˌhaɪəˈrɑːkɪkəl/",
+    "t": "等级制的",
+    "en": "arranged in a graded order of rank"
+  },
+  "breakfasts": {
+    "p": "/ˈbrekfəsts/",
+    "t": "早餐（复数）",
+    "en": "morning meals"
+  },
+  "nihilo": {
+    "p": "/ˈnɪhɪləʊ/",
+    "t": "无（拉丁语，如 ex nihilo 从无）",
+    "en": "nothing (Latin, as in ex nihilo)"
+  },
+  "zakat": {
+    "p": "/zəˈkɑːt/",
+    "t": "天课（伊斯兰教施舍）",
+    "en": "obligatory almsgiving in Islam"
+  },
+  "sadaqah": {
+    "p": "/səˈdɑːkə/",
+    "t": "自愿施舍（伊斯兰教）",
+    "en": "voluntary charity in Islam"
+  },
+  "prophet": {
+    "p": "/ˈprɒfɪt/",
+    "t": "先知",
+    "en": "a person regarded as a messenger of God"
+  },
+  "justly": {
+    "p": "/ˈdʒʌstli/",
+    "t": "公正地",
+    "en": "in a fair and right manner"
+  },
+  "mount": {
+    "p": "/maʊnt/",
+    "t": "登上；增加；山",
+    "en": "to climb or increase; a mountain"
+  },
+  "hoisting": {
+    "p": "/ˈhɔɪstɪŋ/",
+    "t": "升起；吊起",
+    "en": "raising or lifting with ropes or machinery"
+  },
+  "belongings": {
+    "p": "/bɪˈlɒŋɪŋz/",
+    "t": "所有物；财物",
+    "en": "personal possessions"
+  },
+  "dispassionately": {
+    "p": "/dɪsˈpæʃənətli/",
+    "t": "冷静客观地",
+    "en": "in a calm, impartial manner"
+  },
+  "unjust": {
+    "p": "/ˌʌnˈdʒʌst/",
+    "t": "不公正的",
+    "en": "not fair or right"
+  },
+  "volunteering": {
+    "p": "/ˌvɒlənˈtɪərɪŋ/",
+    "t": "志愿服务",
+    "en": "offering to do something without payment"
+  },
+  "remittances": {
+    "p": "/rɪˈmɪtənsɪz/",
+    "t": "汇款（复数）",
+    "en": "sums of money sent, especially abroad"
+  },
+  "bettering": {
+    "p": "/ˈbetərɪŋ/",
+    "t": "改善",
+    "en": "improving or making better"
+  },
+  "spearhead": {
+    "p": "/ˈspɪəhed/",
+    "t": "先锋；带头",
+    "en": "to lead or pioneer an effort"
+  },
+  "meatfree": {
+    "p": "/ˈmiːtfriː/",
+    "t": "无肉的",
+    "en": "containing no meat"
+  },
+  "alternatives": {
+    "p": "/ɔːlˈtɜːnətɪvz/",
+    "t": "替代方案（复数）",
+    "en": "other possible choices or options"
+  },
+  "cafeteria": {
+    "p": "/ˌkæfəˈtɪəriə/",
+    "t": "自助餐厅",
+    "en": "a self-service restaurant"
+  },
+  "unsustainable": {
+    "p": "/ˌʌnsəˈsteɪnəbl/",
+    "t": "不可持续的",
+    "en": "not able to be maintained over time"
+  },
+  "strings": {
+    "p": "/strɪŋz/",
+    "t": "弦；条件",
+    "en": "cords; also conditions attached to an offer"
+  },
+  "paternalism": {
+    "p": "/pəˈtɜːnəlɪzəm/",
+    "t": "家长式作风",
+    "en": "governing or controlling in a fatherly way"
+  },
+  "reminding": {
+    "p": "/rɪˈmaɪndɪŋ/",
+    "t": "提醒",
+    "en": "causing someone to remember"
+  },
+  "interdependency": {
+    "p": "/ˌɪntədɪˈpendənsi/",
+    "t": "相互依赖",
+    "en": "mutual reliance between things or people"
+  },
+  "frills": {
+    "p": "/frɪlz/",
+    "t": "装饰；虚饰",
+    "en": "extra decorative or unnecessary features"
+  },
+  "bucks": {
+    "p": "/bʌks/",
+    "t": "美元（口语）",
+    "en": "dollars (informal)"
+  },
+  "childbrain": {
+    "p": "/ˈtʃaɪldbreɪn/",
+    "t": "儿童大脑",
+    "en": "the brain of a child"
+  },
+  "whined": {
+    "p": "/waɪnd/",
+    "t": "抱怨；哀鸣",
+    "en": "complained in a high, peevish voice"
+  },
+  "dysmorphia": {
+    "p": "/dɪsˈmɔːfiə/",
+    "t": "畸形恐惧；体象障碍",
+    "en": "a distorted perception of one's body"
+  },
+  "leaping": {
+    "p": "/ˈliːpɪŋ/",
+    "t": "跳跃",
+    "en": "jumping forcefully"
+  },
+  "biography": {
+    "p": "/baɪˈɒɡrəfi/",
+    "t": "传记",
+    "en": "an account of someone's life"
+  },
+  "beautifully": {
+    "p": "/ˈbjuːtɪfli/",
+    "t": "美丽地；出色地",
+    "en": "in a beautiful or excellent manner"
+  },
+  "disconnection": {
+    "p": "/ˌdɪskəˈnekʃən/",
+    "t": "断开；脱节",
+    "en": "the state of being separated or detached"
+  },
+  "tunnel": {
+    "p": "/ˈtʌnl/",
+    "t": "隧道",
+    "en": "an underground passage"
+  },
+  "tzedakah": {
+    "p": "/tsəˈdɑːkə/",
+    "t": "慈善（犹太教）",
+    "en": "charity or righteous giving in Judaism"
+  },
+  "sucker": {
+    "p": "/ˈsʌkə/",
+    "t": "易受骗者；吸盘",
+    "en": "a gullible person; a sucking organ"
+  },
+  "gamblers": {
+    "p": "/ˈɡæmbləz/",
+    "t": "赌徒（复数）",
+    "en": "people who gamble"
   }
 }
