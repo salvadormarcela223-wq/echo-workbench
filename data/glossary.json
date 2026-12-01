@@ -75248,5 +75248,95 @@
     "p": "/fɔɪld/",
     "t": "挫败的",
     "en": "prevented from succeeding; thwarted"
+  },
+  "engrossed": {
+    "p": "/ɪnˈɡrəʊst/",
+    "t": "全神贯注的",
+    "en": "completely absorbed or occupied by something"
+  },
+  "climbers": {
+    "p": "/ˈklaɪməz/",
+    "t": "攀登者；攀缘植物",
+    "en": "people who climb, or plants that climb"
+  },
+  "dancers": {
+    "p": "/ˈdɑːnsəz/",
+    "t": "舞者",
+    "en": "people who dance"
+  },
+  "interspersed": {
+    "p": "/ˌɪntəˈspɜːst/",
+    "t": "散布的；点缀的",
+    "en": "scattered among or between other things"
+  },
+  "quotes": {
+    "p": "/kwəʊts/",
+    "t": "引语；引用",
+    "en": "repeated words from a text or speech"
+  },
+  "pours": {
+    "p": "/pɔːz/",
+    "t": "倾注；倒",
+    "en": "causes liquid to flow, or flows heavily"
+  },
+  "energises": {
+    "p": "/ˈenədʒaɪzɪz/",
+    "t": "使充满活力",
+    "en": "gives energy or vitality to"
+  },
+  "wander": {
+    "p": "/ˈwɒndə/",
+    "t": "漫步；走神",
+    "en": "to move or think without a fixed course"
+  },
+  "immerse": {
+    "p": "/ɪˈmɜːs/",
+    "t": "使沉浸；浸入",
+    "en": "to involve deeply or submerge in liquid"
+  },
+  "musicians": {
+    "p": "/mjuˈzɪʃənz/",
+    "t": "音乐家",
+    "en": "people who play or compose music"
+  },
+  "intrinsic": {
+    "p": "/ɪnˈtrɪnsɪk/",
+    "t": "内在的；固有的",
+    "en": "belonging naturally; essential"
+  },
+  "extrinsic": {
+    "p": "/ekˈstrɪnsɪk/",
+    "t": "外在的；外来的",
+    "en": "coming from outside; not inherent"
+  },
+  "notification": {
+    "p": "/ˌnəʊtɪfɪˈkeɪʃn/",
+    "t": "通知；通告",
+    "en": "a message informing someone of something"
+  },
+  "intrusive": {
+    "p": "/ɪnˈtruːsɪv/",
+    "t": "侵入的；打扰的",
+    "en": "causing disruption by entering uninvited"
+  },
+  "mindwandering": {
+    "p": "/ˈmaɪndˌwɒndərɪŋ/",
+    "t": "走神；思维游移",
+    "en": "the mind drifting away from the task at hand"
+  },
+  "neuroticism": {
+    "p": "/njʊəˈrɒtɪsɪzəm/",
+    "t": "神经质",
+    "en": "a personality trait of emotional instability and anxiety"
+  },
+  "distracting": {
+    "p": "/dɪˈstræktɪŋ/",
+    "t": "使人分心的",
+    "en": "drawing attention away from something"
+  },
+  "refocusing": {
+    "p": "/ˌriːˈfəʊkəsɪŋ/",
+    "t": "重新聚焦；重新集中",
+    "en": "focusing attention again"
   }
 }
