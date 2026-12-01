@@ -185,7 +185,8 @@
       "type": "html",
       "sel": "content",
       "dimension": "烟草监管",
-      "region": "中国"
+      "region": "中国",
+      "enabled": false
     },
     {
       "name": "东方烟草网·法治",
@@ -193,7 +194,8 @@
       "type": "html",
       "sel": "content",
       "dimension": "烟草监管",
-      "region": "中国"
+      "region": "中国",
+      "enabled": false
     },
     {
       "name": "东方烟草网·营销",
@@ -201,7 +203,8 @@
       "type": "html",
       "sel": "content",
       "dimension": "烟草监管",
-      "region": "中国"
+      "region": "中国",
+      "enabled": false
     },
     {
       "name": "东方烟草网·科技",
@@ -209,7 +212,8 @@
       "type": "html",
       "sel": "content",
       "dimension": "烟草监管",
-      "region": "中国"
+      "region": "中国",
+      "enabled": false
     },
     {
       "name": "东方烟草网·烟叶",
@@ -217,7 +221,8 @@
       "type": "html",
       "sel": "content",
       "dimension": "烟草监管",
-      "region": "中国"
+      "region": "中国",
+      "enabled": false
     },
     {
       "name": "东方烟草网·工业",
@@ -225,7 +230,8 @@
       "type": "html",
       "sel": "content",
       "dimension": "烟草监管",
-      "region": "中国"
+      "region": "中国",
+      "enabled": false
     }
   ],
   "insights": [
