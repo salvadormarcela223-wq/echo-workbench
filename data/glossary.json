@@ -75338,5 +75338,835 @@
     "p": "/ˌriːˈfəʊkəsɪŋ/",
     "t": "重新聚焦；重新集中",
     "en": "focusing attention again"
+  },
+  "flags": {
+    "p": "/flæɡz/",
+    "t": "旗帜（复数）；标记",
+    "en": "plural of flag; markers or banners"
+  },
+  "reciting": {
+    "p": "/rɪˈsaɪtɪŋ/",
+    "t": "背诵；朗诵",
+    "en": "saying aloud from memory"
+  },
+  "tumour": {
+    "p": "/ˈtjuːmə(r)/",
+    "t": "肿瘤",
+    "en": "an abnormal growth of tissue"
+  },
+  "dimanche": {
+    "p": "/diˈmɑ̃ʃ/",
+    "t": "星期日（法语）",
+    "en": "Sunday (French)"
+  },
+  "samedi": {
+    "p": "/samˈdi/",
+    "t": "星期六（法语）",
+    "en": "Saturday (French)"
+  },
+  "vendredi": {
+    "p": "/vɑ̃dʁəˈdi/",
+    "t": "星期五（法语）",
+    "en": "Friday (French)"
+  },
+  "stimulated": {
+    "p": "/ˈstɪmjuleɪtɪd/",
+    "t": "刺激的；被激发的",
+    "en": "encouraged or aroused to activity"
+  },
+  "repertoire": {
+    "p": "/ˈrepətwɑː(r)/",
+    "t": "全部曲目；全部技能",
+    "en": "a stock of pieces or skills a person can perform"
+  },
+  "sixmonthold": {
+    "p": "/ˌsɪksˈmʌnθəʊld/",
+    "t": "六个月大的",
+    "en": "aged six months"
+  },
+  "bilingually": {
+    "p": "/baɪˈlɪŋɡjuəli/",
+    "t": "双语地",
+    "en": "in two languages"
+  },
+  "multilingual": {
+    "p": "/ˌmʌltiˈlɪŋɡwəl/",
+    "t": "多语言的",
+    "en": "using or speaking several languages"
+  },
+  "dated": {
+    "p": "/ˈdeɪtɪd/",
+    "t": "过时的；注明日期的",
+    "en": "old-fashioned; marked with a date"
+  },
+  "lowerpriority": {
+    "p": "/ˌləʊə praɪˈɒrəti/",
+    "t": "较低优先级",
+    "en": "of lesser importance or urgency"
+  },
+  "electrically": {
+    "p": "/ɪˈlektrɪkli/",
+    "t": "用电地；电力地",
+    "en": "by means of electricity"
+  },
+  "represented": {
+    "p": "/ˌreprɪˈzentɪd/",
+    "t": "代表的；被表现的",
+    "en": "stood for or depicted"
+  },
+  "atlas": {
+    "p": "/ˈætləs/",
+    "t": "地图册；图谱",
+    "en": "a book of maps or charts"
+  },
+  "cavernoma": {
+    "p": "/ˌkævəˈnəʊmə/",
+    "t": "海绵状血管瘤",
+    "en": "a cluster of abnormal blood vessels in the brain"
+  },
+  "neuropsychologist": {
+    "p": "/ˌnjʊərəʊsaɪˈkɒlədʒɪst/",
+    "t": "神经心理学家",
+    "en": "a specialist in brain-behaviour relationships"
+  },
+  "translator": {
+    "p": "/trænzˈleɪtə(r)/",
+    "t": "翻译者；译者",
+    "en": "a person who translates texts"
+  },
+  "intonation": {
+    "p": "/ˌɪntəˈneɪʃn/",
+    "t": "语调",
+    "en": "the rise and fall of the voice in speech"
+  },
+  "fluency": {
+    "p": "/ˈfluːənsi/",
+    "t": "流利；流畅",
+    "en": "the ability to speak or write smoothly"
+  },
+  "tumours": {
+    "p": "/ˈtjuːməz/",
+    "t": "肿瘤（复数）",
+    "en": "plural of tumour; abnormal growths"
+  },
+  "unaffected": {
+    "p": "/ˌʌnəˈfektɪd/",
+    "t": "未受影响的；自然的",
+    "en": "not influenced or harmed; sincere"
+  },
+  "reorganisation": {
+    "p": "/ˌriːˌɔːɡənaɪˈzeɪʃn/",
+    "t": "重组；重新组织",
+    "en": "the act of organizing again"
+  },
+  "bilingual": {
+    "p": "/baɪˈlɪŋɡwəl/",
+    "t": "双语的；会说两种语言的",
+    "en": "using or able to speak two languages"
+  },
+  "utopian": {
+    "p": "/juːˈtəʊpiən/",
+    "t": "乌托邦的；空想的",
+    "en": "idealistic and impractical; relating to an imagined perfect society"
+  },
+  "dreamt": {
+    "p": "/dremt/",
+    "t": "dream的过去式/过去分词",
+    "en": "past tense and past participle of dream"
+  },
+  "fondest": {
+    "p": "/ˈfɒndɪst/",
+    "t": "最喜爱的；最深情的",
+    "en": "most affectionate or most cherished"
+  },
+  "linguist": {
+    "p": "/ˈlɪŋɡwɪst/",
+    "t": "语言学家",
+    "en": "a person who studies languages"
+  },
+  "pessimism": {
+    "p": "/ˈpesɪmɪzəm/",
+    "t": "悲观；悲观主义",
+    "en": "a tendency to expect the worst outcome"
+  },
+  "doomsayers": {
+    "p": "/ˈduːmseɪəz/",
+    "t": "末日预言者",
+    "en": "people who predict disaster or doom"
+  },
+  "streak": {
+    "p": "/striːk/",
+    "t": "倾向；一连串",
+    "en": "a continuous period or a characteristic tendency"
+  },
+  "technologically": {
+    "p": "/ˌteknəˈlɒdʒɪkli/",
+    "t": "技术上地",
+    "en": "in a manner relating to technology"
+  },
+  "prosperous": {
+    "p": "/ˈprɒspərəs/",
+    "t": "繁荣的；富裕的",
+    "en": "successful and wealthy"
+  },
+  "eloquently": {
+    "p": "/ˈeləkwəntli/",
+    "t": "雄辩地；有说服力地",
+    "en": "in a fluent and persuasive manner"
+  },
+  "ingenuity": {
+    "p": "/ˌɪndʒəˈnjuːəti/",
+    "t": "独创性；聪明才智",
+    "en": "the quality of being clever and inventive"
+  },
+  "doomerism": {
+    "p": "/ˈduːmərɪzəm/",
+    "t": "末日主义",
+    "en": "a belief that disaster or collapse is inevitable"
+  },
+  "perils": {
+    "p": "/ˈperɪlz/",
+    "t": "危险",
+    "en": "serious dangers or risks"
+  },
+  "obsolete": {
+    "p": "/ˈɒbsəliːt/",
+    "t": "过时的；淘汰的",
+    "en": "no longer in use or out of date"
+  },
+  "concision": {
+    "p": "/kənˈsɪʒən/",
+    "t": "简洁",
+    "en": "the quality of being brief and concise"
+  },
+  "lamenting": {
+    "p": "/ləˈmentɪŋ/",
+    "t": "哀叹；悲悼",
+    "en": "expressing grief or regret"
+  },
+  "pessimists": {
+    "p": "/ˈpesɪmɪsts/",
+    "t": "悲观主义者",
+    "en": "people who expect the worst"
+  },
+  "revolutions": {
+    "p": "/ˌrevəˈluːʃənz/",
+    "t": "革命；巨变",
+    "en": "fundamental changes or uprisings"
+  },
+  "betterment": {
+    "p": "/ˈbetəmənt/",
+    "t": "改善；改良",
+    "en": "the process of improving something"
+  },
+  "toilets": {
+    "p": "/ˈtɔɪləts/",
+    "t": "厕所",
+    "en": "fixtures or rooms for urination and defecation"
+  },
+  "annoyances": {
+    "p": "/əˈnɔɪənsɪz/",
+    "t": "烦扰；烦恼事",
+    "en": "things that cause irritation"
+  },
+  "consists": {
+    "p": "/kənˈsɪsts/",
+    "t": "由…组成",
+    "en": "is composed or made up of"
+  },
+  "disadvantages": {
+    "p": "/ˌdɪsədˈvɑːntɪdʒɪz/",
+    "t": "缺点；不利条件",
+    "en": "unfavorable conditions or drawbacks"
+  },
+  "technopessimist": {
+    "p": "/ˌteknəʊˈpesɪmɪst/",
+    "t": "技术悲观主义者",
+    "en": "a person who expects technology to bring harm"
+  },
+  "envying": {
+    "p": "/ˈenviɪŋ/",
+    "t": "羡慕；嫉妒",
+    "en": "feeling envy toward"
+  },
+  "smallpoxridden": {
+    "p": "/ˈsmɔːlpɒksˌrɪdən/",
+    "t": "饱受天花之苦的",
+    "en": "afflicted by smallpox"
+  },
+  "outhouseusing": {
+    "p": "/ˈaʊthaʊsˌjuːzɪŋ/",
+    "t": "使用户外厕所的",
+    "en": "using an outdoor toilet"
+  },
+  "discontinuous": {
+    "p": "/ˌdɪskənˈtɪnjuəs/",
+    "t": "不连续的",
+    "en": "lacking continuity; interrupted"
+  },
+  "continuation": {
+    "p": "/kənˌtɪnjuˈeɪʃən/",
+    "t": "延续；继续",
+    "en": "the act of continuing"
+  },
+  "robotics": {
+    "p": "/rəʊˈbɒtɪks/",
+    "t": "机器人技术",
+    "en": "the science of designing and building robots"
+  },
+  "oligarchy": {
+    "p": "/ˈɒlɪɡɑːki/",
+    "t": "寡头政治",
+    "en": "rule by a small group of people"
+  },
+  "underwritten": {
+    "p": "/ˌʌndəˈrɪtən/",
+    "t": "承保；资助；支持",
+    "en": "financially guaranteed or supported"
+  },
+  "rulers": {
+    "p": "/ˈruːləz/",
+    "t": "统治者",
+    "en": "people who govern"
+  },
+  "armed": {
+    "p": "/ɑːmd/",
+    "t": "武装的",
+    "en": "equipped with weapons"
+  },
+  "commandeer": {
+    "p": "/ˌkɒmənˈdɪə/",
+    "t": "征用；强占",
+    "en": "to seize for official or military use"
+  },
+  "capitalist": {
+    "p": "/ˈkæpɪtəlɪst/",
+    "t": "资本家；资本主义的",
+    "en": "a supporter of capitalism; relating to capitalism"
+  },
+  "prosperity": {
+    "p": "/prɒˈsperəti/",
+    "t": "繁荣；兴旺",
+    "en": "the state of being successful and wealthy"
+  },
+  "crossclass": {
+    "p": "/ˈkrɒsˌklɑːs/",
+    "t": "跨阶级的",
+    "en": "spanning different social classes"
+  },
+  "liberate": {
+    "p": "/ˈlɪbəreɪt/",
+    "t": "解放；释放",
+    "en": "to set free"
+  },
+  "automate": {
+    "p": "/ˈɔːtəmeɪt/",
+    "t": "使自动化",
+    "en": "to make a process operate automatically"
+  },
+  "neofeudalism": {
+    "p": "/ˌniːəʊˈfjuːdəlɪzəm/",
+    "t": "新封建主义",
+    "en": "a modern system resembling feudal hierarchy"
+  },
+  "peasantfarmers": {
+    "p": "/ˈpezəntˌfɑːməz/",
+    "t": "农民",
+    "en": "small-scale farmers of low social status"
+  },
+  "chambermaids": {
+    "p": "/ˈtʃeɪmbəmeɪdz/",
+    "t": "女服务员；清洁女工",
+    "en": "women who clean hotel rooms"
+  },
+  "stockers": {
+    "p": "/ˈstɒkəz/",
+    "t": "理货员；库存员",
+    "en": "people who stock shelves or goods"
+  },
+  "drudgelike": {
+    "p": "/ˈdrʌdʒlaɪk/",
+    "t": "苦役般的",
+    "en": "resembling hard, menial work"
+  },
+  "surpluses": {
+    "p": "/ˈsɜːpləsɪz/",
+    "t": "盈余；过剩",
+    "en": "amounts exceeding what is needed"
+  },
+  "outperform": {
+    "p": "/ˌaʊtpəˈfɔːm/",
+    "t": "胜过；表现优于",
+    "en": "to do better than"
+  },
+  "avenue": {
+    "p": "/ˈævənjuː/",
+    "t": "途径；大道",
+    "en": "a way of approaching something; a broad street"
+  },
+  "hobbies": {
+    "p": "/ˈhɒbɪz/",
+    "t": "爱好",
+    "en": "leisure activities done for pleasure"
+  },
+  "unknowns": {
+    "p": "/ˌʌnˈnəʊnz/",
+    "t": "未知事物",
+    "en": "things that are not known"
+  },
+  "appetites": {
+    "p": "/ˈæpɪtaɪts/",
+    "t": "欲望；食欲",
+    "en": "desires or cravings"
+  },
+  "infinite": {
+    "p": "/ˈɪnfɪnət/",
+    "t": "无限的",
+    "en": "without limits or bounds"
+  },
+  "clearers": {
+    "p": "/ˈklɪərəz/",
+    "t": "清除者；清理者",
+    "en": "people or things that clear"
+  },
+  "planters": {
+    "p": "/ˈplɑːntəz/",
+    "t": "种植者；花盆",
+    "en": "people who plant; containers for plants"
+  },
+  "mathematicians": {
+    "p": "/ˌmæθəməˈtɪʃənz/",
+    "t": "数学家",
+    "en": "experts in mathematics"
+  },
+  "devaluing": {
+    "p": "/ˌdiːˈvæljuːɪŋ/",
+    "t": "贬低；使贬值",
+    "en": "reducing the value of"
+  },
+  "toolset": {
+    "p": "/ˈtuːlset/",
+    "t": "工具集",
+    "en": "a set of tools or methods"
+  },
+  "powerfully": {
+    "p": "/ˈpaʊəfəli/",
+    "t": "强有力地",
+    "en": "in a strong or forceful manner"
+  },
+  "theorems": {
+    "p": "/ˈθɪərəmz/",
+    "t": "定理",
+    "en": "proven mathematical statements"
+  },
+  "indispensable": {
+    "p": "/ˌɪndɪˈspensəbl/",
+    "t": "不可或缺的",
+    "en": "absolutely necessary"
+  },
+  "proofs": {
+    "p": "/pruːfs/",
+    "t": "证明；证据",
+    "en": "evidence or logical demonstrations"
+  },
+  "conjectures": {
+    "p": "/kənˈdʒektʃəz/",
+    "t": "猜想；推测",
+    "en": "opinions formed without firm evidence"
+  },
+  "blogger": {
+    "p": "/ˈblɒɡə/",
+    "t": "博主；博客作者",
+    "en": "a person who writes a blog"
+  },
+  "unaligned": {
+    "p": "/ˌʌnəˈlaɪnd/",
+    "t": "不结盟的；未对齐的",
+    "en": "not allied or not in line"
+  },
+  "antithetical": {
+    "p": "/ˌæntɪˈθetɪkl/",
+    "t": "对立的；相反的",
+    "en": "directly opposed"
+  },
+  "entail": {
+    "p": "/ɪnˈteɪl/",
+    "t": "需要；涉及",
+    "en": "to involve as a necessary part"
+  },
+  "concluding": {
+    "p": "/kənˈkluːdɪŋ/",
+    "t": "结束的；最后的",
+    "en": "final or bringing to an end"
+  },
+  "exterminating": {
+    "p": "/ɪkˈstɜːmɪneɪtɪŋ/",
+    "t": "消灭；根除",
+    "en": "destroying completely"
+  },
+  "masse": {
+    "p": "/mæs/",
+    "t": "全体；大量（en masse）",
+    "en": "in a group; all together"
+  },
+  "bundled": {
+    "p": "/ˈbʌndld/",
+    "t": "捆绑的；打包的",
+    "en": "tied or packaged together"
+  },
+  "invention": {
+    "p": "/ɪnˈvenʃən/",
+    "t": "发明",
+    "en": "something newly created or devised"
+  },
+  "gadget": {
+    "p": "/ˈɡædʒɪt/",
+    "t": "小装置；小玩意",
+    "en": "a small mechanical device"
+  },
+  "devise": {
+    "p": "/dɪˈvaɪz/",
+    "t": "设计；发明",
+    "en": "to plan or invent"
+  },
+  "conjure": {
+    "p": "/ˈkʌndʒə/",
+    "t": "变出；想象出",
+    "en": "to bring to mind or produce as if by magic"
+  },
+  "cures": {
+    "p": "/kjʊəz/",
+    "t": "疗法；治愈",
+    "en": "treatments that heal diseases"
+  },
+  "unfathomably": {
+    "p": "/ʌnˈfæðəməbli/",
+    "t": "深不可测地",
+    "en": "in a way impossible to understand"
+  },
+  "deduce": {
+    "p": "/dɪˈdjuːs/",
+    "t": "推断；演绎",
+    "en": "to reach a conclusion by reasoning"
+  },
+  "armchair": {
+    "p": "/ˈɑːmtʃeə/",
+    "t": "扶手椅；空谈的",
+    "en": "an easy chair; theoretical rather than practical"
+  },
+  "hinge": {
+    "p": "/hɪndʒ/",
+    "t": "取决于；铰链",
+    "en": "to depend on; a joint for a door"
+  },
+  "genocidal": {
+    "p": "/ˌdʒenəˈsaɪdl/",
+    "t": "种族灭绝的",
+    "en": "relating to the deliberate killing of a people"
+  },
+  "omnipotent": {
+    "p": "/ɒmˈnɪpətənt/",
+    "t": "全能的",
+    "en": "having unlimited power"
+  },
+  "equate": {
+    "p": "/ɪˈkweɪt/",
+    "t": "等同；使相等",
+    "en": "to treat as equal"
+  },
+  "hackproof": {
+    "p": "/ˈhækpruːf/",
+    "t": "防黑客的",
+    "en": "secure against hacking"
+  },
+  "liable": {
+    "p": "/ˈlaɪəbl/",
+    "t": "有责任的；易于…的",
+    "en": "legally responsible or likely to"
+  },
+  "relinquishing": {
+    "p": "/rɪˈlɪŋkwɪʃɪŋ/",
+    "t": "放弃；让出",
+    "en": "giving up or surrendering"
+  },
+  "fretting": {
+    "p": "/ˈfretɪŋ/",
+    "t": "烦恼；焦虑",
+    "en": "worrying or being anxious"
+  },
+  "nebulous": {
+    "p": "/ˈnebjələs/",
+    "t": "模糊的；朦胧的",
+    "en": "vague or ill-defined"
+  },
+  "empowers": {
+    "p": "/ɪmˈpaʊəz/",
+    "t": "授权；使有能力",
+    "en": "gives power or authority to"
+  },
+  "dwindle": {
+    "p": "/ˈdwɪndl/",
+    "t": "减少；缩小",
+    "en": "to diminish gradually"
+  },
+  "geopolitics": {
+    "p": "/ˌdʒiːəʊˈpɒlətɪks/",
+    "t": "地缘政治",
+    "en": "politics influenced by geography"
+  },
+  "airplanes": {
+    "p": "/ˈeəpleɪnz/",
+    "t": "飞机",
+    "en": "powered flying vehicles"
+  },
+  "fines": {
+    "p": "/faɪnz/",
+    "t": "罚款",
+    "en": "sums of money paid as penalties"
+  },
+  "reputational": {
+    "p": "/ˌrepjuˈteɪʃənl/",
+    "t": "声誉的",
+    "en": "relating to reputation"
+  },
+  "tempted": {
+    "p": "/ˈtemptɪd/",
+    "t": "被诱惑的",
+    "en": "enticed or inclined to do something"
+  },
+  "situational": {
+    "p": "/ˌsɪtʃuˈeɪʃənl/",
+    "t": "情境的；因情况而异的",
+    "en": "relating to a particular situation"
+  },
+  "fanciful": {
+    "p": "/ˈfænsɪfl/",
+    "t": "幻想的；不切实际的",
+    "en": "imaginative and unrealistic"
+  },
+  "doomerfiction": {
+    "p": "/ˈduːməˌfɪkʃən/",
+    "t": "末日小说",
+    "en": "fiction depicting inevitable doom"
+  },
+  "criminally": {
+    "p": "/ˈkrɪmɪnəli/",
+    "t": "犯罪地；刑事上",
+    "en": "in a criminal manner"
+  },
+  "untested": {
+    "p": "/ˌʌnˈtestɪd/",
+    "t": "未经测试的",
+    "en": "not yet tried or verified"
+  },
+  "conspiracies": {
+    "p": "/kənˈspɪrəsɪz/",
+    "t": "阴谋",
+    "en": "secret plans by groups to do harm"
+  },
+  "homicidal": {
+    "p": "/ˌhɒmɪˈsaɪdl/",
+    "t": "有杀人倾向的",
+    "en": "likely to commit murder"
+  },
+  "theoretical": {
+    "p": "/ˌθɪəˈretɪkl/",
+    "t": "理论的；假设的",
+    "en": "based on theory rather than practice"
+  },
+  "capping": {
+    "p": "/ˈkæpɪŋ/",
+    "t": "设定上限；封顶",
+    "en": "setting an upper limit on"
+  },
+  "unattainable": {
+    "p": "/ˌʌnəˈteɪnəbl/",
+    "t": "无法达到的",
+    "en": "impossible to achieve"
+  },
+  "stewarded": {
+    "p": "/ˈstjuːədɪd/",
+    "t": "管理的；照管的",
+    "en": "managed or looked after responsibly"
+  },
+  "supersede": {
+    "p": "/ˌsuːpəˈsiːd/",
+    "t": "取代；代替",
+    "en": "to take the place of"
+  },
+  "subjugate": {
+    "p": "/ˈsʌbdʒuɡeɪt/",
+    "t": "征服；使屈服",
+    "en": "to bring under control or domination"
+  },
+  "offchance": {
+    "p": "/ˈɒftʃɑːns/",
+    "t": "微小的可能性",
+    "en": "a slight possibility"
+  },
+  "attained": {
+    "p": "/əˈteɪnd/",
+    "t": "达到；获得",
+    "en": "achieved or reached"
+  },
+  "ironically": {
+    "p": "/aɪˈrɒnɪkli/",
+    "t": "讽刺地",
+    "en": "in a way that is contrary to expectation"
+  },
+  "endow": {
+    "p": "/ɪnˈdaʊ/",
+    "t": "赋予；捐赠",
+    "en": "to give a quality or provide funds"
+  },
+  "motive": {
+    "p": "/ˈməʊtɪv/",
+    "t": "动机",
+    "en": "a reason for acting"
+  },
+  "selfpreservation": {
+    "p": "/ˌselfˌprezəˈveɪʃən/",
+    "t": "自我保护",
+    "en": "the instinct to protect oneself"
+  },
+  "needn": {
+    "p": "/ˈniːdnt/",
+    "t": "needn't的缩略形式",
+    "en": "contraction of need not"
+  },
+  "misalignment": {
+    "p": "/ˌmɪsəˈlaɪnmənt/",
+    "t": "错位；不一致",
+    "en": "lack of proper alignment or agreement"
+  },
+  "agnostic": {
+    "p": "/æɡˈnɒstɪk/",
+    "t": "不可知论者；不确定的",
+    "en": "one who believes nothing is known about God; noncommittal"
+  },
+  "undesired": {
+    "p": "/ˌʌndɪˈzaɪəd/",
+    "t": "不想要的",
+    "en": "not wanted"
+  },
+  "harboring": {
+    "p": "/ˈhɑːbərɪŋ/",
+    "t": "怀有；藏匿",
+    "en": "holding or sheltering"
+  },
+  "manipulating": {
+    "p": "/məˈnɪpjuleɪtɪŋ/",
+    "t": "操纵；操控",
+    "en": "controlling or influencing cleverly"
+  },
+  "gratifies": {
+    "p": "/ˈɡrætɪfaɪz/",
+    "t": "使满足；使高兴",
+    "en": "gives pleasure or satisfaction to"
+  },
+  "unprecedentedly": {
+    "p": "/ʌnˈpresɪdentɪdli/",
+    "t": "前所未有地",
+    "en": "in a manner never seen before"
+  },
+  "ondemand": {
+    "p": "/ˌɒn dɪˈmɑːnd/",
+    "t": "按需的",
+    "en": "available whenever requested"
+  },
+  "algorithmically": {
+    "p": "/ˌælɡəˈrɪðmɪkli/",
+    "t": "算法上地",
+    "en": "by means of algorithms"
+  },
+  "conditioned": {
+    "p": "/kənˈdɪʃənd/",
+    "t": "受条件影响的；有条件的",
+    "en": "influenced by training or circumstances"
+  },
+  "enlightening": {
+    "p": "/ɪnˈlaɪtənɪŋ/",
+    "t": "有启发性的",
+    "en": "giving insight or understanding"
+  },
+  "compiling": {
+    "p": "/kəmˈpaɪlɪŋ/",
+    "t": "汇编；编纂",
+    "en": "collecting and arranging information"
+  },
+  "immiserating": {
+    "p": "/ɪˈmɪzəreɪtɪŋ/",
+    "t": "使贫困；使痛苦",
+    "en": "making miserable or poor"
+  },
+  "selfcorrection": {
+    "p": "/ˌselfkəˈrekʃən/",
+    "t": "自我纠正",
+    "en": "the act of correcting oneself"
+  },
+  "minimizing": {
+    "p": "/ˈmɪnɪmaɪzɪŋ/",
+    "t": "使最小化；减到最少",
+    "en": "reducing to the smallest amount"
+  },
+  "plentiful": {
+    "p": "/ˈplentɪfl/",
+    "t": "丰富的；充足的",
+    "en": "existing in large amounts"
+  },
+  "reinforce": {
+    "p": "/ˌriːɪnˈfɔːs/",
+    "t": "加强；强化",
+    "en": "to strengthen or make stronger"
+  },
+  "progression": {
+    "p": "/prəˈɡreʃən/",
+    "t": "进展；进程",
+    "en": "the process of moving forward"
+  },
+  "endowment": {
+    "p": "/ɪnˈdaʊmənt/",
+    "t": "天赋；捐赠",
+    "en": "a natural ability or a fund donation"
+  },
+  "instinctive": {
+    "p": "/ɪnˈstɪŋktɪv/",
+    "t": "本能的",
+    "en": "based on instinct rather than thought"
+  },
+  "laboriously": {
+    "p": "/ləˈbɔːriəsli/",
+    "t": "费力地",
+    "en": "with great effort"
+  },
+  "regress": {
+    "p": "/rɪˈɡres/",
+    "t": "倒退；退化",
+    "en": "to return to an earlier or worse state"
+  },
+  "skeptics": {
+    "p": "/ˈskeptɪks/",
+    "t": "怀疑论者",
+    "en": "people who doubt accepted beliefs"
+  },
+  "nonmystical": {
+    "p": "/ˌnɒnˈmɪstɪkl/",
+    "t": "非神秘的",
+    "en": "not involving mysticism"
+  },
+  "trumps": {
+    "p": "/trʌmps/",
+    "t": "胜过；王牌",
+    "en": "surpasses or has advantage over"
+  },
+  "smear": {
+    "p": "/smɪə/",
+    "t": "诽谤；涂抹",
+    "en": "to damage reputation with false claims; to spread"
+  },
+  "purges": {
+    "p": "/ˈpɜːdʒɪz/",
+    "t": "清洗；清除",
+    "en": "removals of unwanted people or things"
   }
 }
