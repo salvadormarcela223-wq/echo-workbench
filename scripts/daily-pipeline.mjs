@@ -109,6 +109,10 @@ function tryRun(cmd, label) {
     process.exit(0);
   }
 
+  // 2b. DeepSeek 撰写中文摘要（2026-12-02 用户拍板）：所有新入库情报条目由 AI 依据正文写
+  //     「文章内容+核心结论+行业意义」中文摘要，替代原文截取碎片；存量不动；文献不在此列。
+  tryRun('node scripts/ai-summary.mjs', 'DeepSeek 摘要撰写');
+
   // 3. 严格质检 + 自愈：题录条目（valve=pass / lit=citation）只查题录字段；
   //    残余的富集空白类坏条目（极旧存量）先丢弃，其余照常发布
   const draftRaw = JSON.parse(fs.readFileSync(DRAFT, 'utf-8').replace(/^﻿/, ''));
