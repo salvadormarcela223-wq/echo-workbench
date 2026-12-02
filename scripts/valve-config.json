@@ -4,7 +4,6 @@
   "minBodyChars": { "news": 600, "insights": 800 },
   "hardMinChars": 150,
   "bodyHeadForAI": 300,
-  "batchCap": 60,
   "zhTitleMax": 20,
   "zhSummaryMax": 120,
   "domains": ["感官科学", "品牌营销", "消费者洞察", "政策法规", "市场数据", "企业战略"],

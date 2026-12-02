@@ -234,16 +234,8 @@ async function l3(batch) {
       // --dry 纯预览：不改草稿、不写回，疑似条目保持原样（0 副作用、0 token）
       console.log(`--dry：${toL3.length} 条疑似未判定（--dry 不调用 DeepSeek、不改草稿）`);
       stats.pending = toL3.length;
-    } else if (toL3.length > CFG.batchCap) {
-      // 超批量上限：只判最近 batchCap 条，其余本轮不入选（显式告警 + 写丢弃日志，下轮源列表通常还会给）
-      const judged = toL3.slice(0, CFG.batchCap);
-      const overflow = toL3.slice(CFG.batchCap);
-      console.log(`⚠️ 待判 ${toL3.length} 条超过批量上限 ${CFG.batchCap}：本轮先判最近 ${CFG.batchCap} 条，其余 ${overflow.length} 条本轮不入选（显式告警，非静默）`);
-      overflow.forEach((c) => { discard(c.it, c.g, 'L3-pending', '超批量上限，本轮未判定不入选'); c.it.__remove = true; });
-      stats.pending = overflow.length;
-      const byId = await l3(judged);
-      applyL3(judged, byId, stats);
     } else {
+      // 框架 v4 原文：L3 每天最多一次批量 —— 当日全部候选一次判完，不设条数上限（2026-12-02 用户确认，删除此前擅自加的 60 条截断）
       const byId = await l3(toL3);
       applyL3(toL3, byId, stats);
     }
