@@ -76168,5 +76168,880 @@
     "p": "/ˈpɜːdʒɪz/",
     "t": "清洗；清除",
     "en": "removals of unwanted people or things"
+  },
+  "dinosaur": {
+    "p": "/ˈdaɪnəsɔː/",
+    "t": "恐龙",
+    "en": "a prehistoric reptile of the Mesozoic era"
+  },
+  "crawlies": {
+    "p": "/ˈkrɔːliz/",
+    "t": "爬虫（口语）",
+    "en": "small crawling creatures, informally"
+  },
+  "handsized": {
+    "p": "/ˈhændsaɪzd/",
+    "t": "手掌大小的",
+    "en": "about the size of a hand"
+  },
+  "arthropods": {
+    "p": "/ˈɑːθrəpɒdz/",
+    "t": "节肢动物",
+    "en": "invertebrates with jointed limbs and exoskeletons"
+  },
+  "arachnids": {
+    "p": "/əˈræknɪdz/",
+    "t": "蛛形纲动物",
+    "en": "eight-legged arthropods such as spiders and scorpions"
+  },
+  "scorpions": {
+    "p": "/ˈskɔːpiənz/",
+    "t": "蝎子",
+    "en": "arachnids with pincers and a venomous tail"
+  },
+  "myriapods": {
+    "p": "/ˈmɪriəpɒdz/",
+    "t": "多足类动物",
+    "en": "arthropods with many legs, e.g. centipedes"
+  },
+  "centipedes": {
+    "p": "/ˈsentɪpiːdz/",
+    "t": "蜈蚣",
+    "en": "long arthropods with one pair of legs per segment"
+  },
+  "millipedes": {
+    "p": "/ˈmɪlɪpiːdz/",
+    "t": "马陆（千足虫）",
+    "en": "cylindrical arthropods with two pairs of legs per segment"
+  },
+  "miniscule": {
+    "p": "/ˈmɪnɪskjuːl/",
+    "t": "极小的",
+    "en": "extremely small"
+  },
+  "rivalled": {
+    "p": "/ˈraɪvld/",
+    "t": "与……匹敌",
+    "en": "equalled or matched in quality"
+  },
+  "gigas": {
+    "p": "/ˈɡaɪɡæs/",
+    "t": "巨（种名）",
+    "en": "giant; used in taxonomic names"
+  },
+  "scorpion": {
+    "p": "/ˈskɔːpiən/",
+    "t": "蝎子",
+    "en": "an arachnid with pincers and a stinging tail"
+  },
+  "cmlong": {
+    "p": "/ˌsiːˈem lɒŋ/",
+    "t": "厘米长",
+    "en": "centimetres long"
+  },
+  "pincers": {
+    "p": "/ˈpɪnsəz/",
+    "t": "钳子",
+    "en": "claw-like grasping organs"
+  },
+  "semiaquatic": {
+    "p": "/ˌsemiəˈkwætɪk/",
+    "t": "半水生的",
+    "en": "partly living in water"
+  },
+  "gigantism": {
+    "p": "/ˈdʒaɪɡæntɪzəm/",
+    "t": "巨型化",
+    "en": "the condition of being unusually large"
+  },
+  "metre": {
+    "p": "/ˈmiːtə/",
+    "t": "米",
+    "en": "a unit of length equal to 100 centimetres"
+  },
+  "belonged": {
+    "p": "/bɪˈlɒŋd/",
+    "t": "属于",
+    "en": "was the property or member of"
+  },
+  "arthropod": {
+    "p": "/ˈɑːθrəpɒd/",
+    "t": "节肢动物",
+    "en": "an invertebrate with a segmented body and jointed limbs"
+  },
+  "rhenaniae": {
+    "p": "/rɪˈneɪniaɪ/",
+    "t": "（种名）莱茵的",
+    "en": "of the Rhine; used in taxonomic names"
+  },
+  "brackish": {
+    "p": "/ˈbrækɪʃ/",
+    "t": "微咸的",
+    "en": "slightly salty, as of mixed fresh and sea water"
+  },
+  "lagoons": {
+    "p": "/ləˈɡuːnz/",
+    "t": "潟湖",
+    "en": "shallow bodies of water separated from the sea"
+  },
+  "deltas": {
+    "p": "/ˈdeltəz/",
+    "t": "三角洲",
+    "en": "triangular areas where rivers meet the sea"
+  },
+  "floodplains": {
+    "p": "/ˈflʌdpleɪnz/",
+    "t": "洪泛平原",
+    "en": "flat land beside rivers prone to flooding"
+  },
+  "eyesight": {
+    "p": "/ˈaɪsaɪt/",
+    "t": "视力",
+    "en": "the ability to see"
+  },
+  "crushing": {
+    "p": "/ˈkrʌʃɪŋ/",
+    "t": "压碎的；巨大的",
+    "en": "squeezing destructively; overwhelming"
+  },
+  "armoured": {
+    "p": "/ˈɑːməd/",
+    "t": "有装甲的",
+    "en": "protected by armour"
+  },
+  "gnarly": {
+    "p": "/ˈnɑːli/",
+    "t": "扭曲多节的",
+    "en": "gnarled and twisted"
+  },
+  "riverside": {
+    "p": "/ˈrɪvəsaɪd/",
+    "t": "河边的",
+    "en": "beside a river"
+  },
+  "stroll": {
+    "p": "/strəʊl/",
+    "t": "漫步",
+    "en": "a leisurely walk"
+  },
+  "fossils": {
+    "p": "/ˈfɒslz/",
+    "t": "化石",
+    "en": "preserved remains of ancient organisms"
+  },
+  "myriapod": {
+    "p": "/ˈmɪriəpɒd/",
+    "t": "多足类动物",
+    "en": "an arthropod with many legs"
+  },
+  "bloody": {
+    "p": "/ˈblʌdi/",
+    "t": "血腥的",
+    "en": "covered in or involving blood"
+  },
+  "armour": {
+    "p": "/ˈɑːmə/",
+    "t": "盔甲；装甲",
+    "en": "protective covering"
+  },
+  "decomposing": {
+    "p": "/ˌdiːkəmˈpəʊzɪŋ/",
+    "t": "腐烂的",
+    "en": "rotting; breaking down"
+  },
+  "teeming": {
+    "p": "/ˈtiːmɪŋ/",
+    "t": "充满的；拥挤的",
+    "en": "full of; swarming"
+  },
+  "slicing": {
+    "p": "/ˈslaɪsɪŋ/",
+    "t": "切开的",
+    "en": "cutting into slices"
+  },
+  "bulging": {
+    "p": "/ˈbʌldʒɪŋ/",
+    "t": "鼓起的",
+    "en": "swelling outward"
+  },
+  "unblinking": {
+    "p": "/ʌnˈblɪŋkɪŋ/",
+    "t": "不眨眼的",
+    "en": "not blinking; steady"
+  },
+  "glasslike": {
+    "p": "/ˈɡlɑːslaɪk/",
+    "t": "玻璃般的",
+    "en": "resembling glass"
+  },
+  "glittered": {
+    "p": "/ˈɡlɪtəd/",
+    "t": "闪闪发光",
+    "en": "shone with sparkling light"
+  },
+  "swampy": {
+    "p": "/ˈswɒmpi/",
+    "t": "沼泽的",
+    "en": "marshy; like a swamp"
+  },
+  "homeland": {
+    "p": "/ˈhəʊmlænd/",
+    "t": "故乡；家园",
+    "en": "native country or region"
+  },
+  "permiana": {
+    "p": "/pɜːmiˈɑːnə/",
+    "t": "（种名）二叠纪的",
+    "en": "of the Permian period; used in taxonomic names"
+  },
+  "dragonflylike": {
+    "p": "/ˈdræɡənflaɪlaɪk/",
+    "t": "像蜻蜓的",
+    "en": "resembling a dragonfly"
+  },
+  "diversify": {
+    "p": "/daɪˈvɜːsɪfaɪ/",
+    "t": "多样化",
+    "en": "to make or become more varied"
+  },
+  "clocking": {
+    "p": "/ˈklɒkɪŋ/",
+    "t": "达到（速度等）",
+    "en": "recording or reaching a measurement"
+  },
+  "raccoonsized": {
+    "p": "/rəˈkuːnsaɪzd/",
+    "t": "浣熊大小的",
+    "en": "about the size of a raccoon"
+  },
+  "carnivore": {
+    "p": "/ˈkɑːnɪvɔː/",
+    "t": "食肉动物",
+    "en": "an animal that eats meat"
+  },
+  "scavenger": {
+    "p": "/ˈskævɪndʒə/",
+    "t": "食腐动物",
+    "en": "an animal that feeds on dead matter"
+  },
+  "trilobite": {
+    "p": "/ˈtraɪləbaɪt/",
+    "t": "三叶虫",
+    "en": "an extinct marine arthropod"
+  },
+  "acanthopleurella": {
+    "p": "/əˌkænθəplʊəˈrɛlə/",
+    "t": "（属名）小棘肋虫",
+    "en": "a genus of fossil arthropods"
+  },
+  "stipulae": {
+    "p": "/ˈstɪpjʊliː/",
+    "t": "托叶",
+    "en": "small leaf-like appendages at a leaf base"
+  },
+  "mates": {
+    "p": "/meɪts/",
+    "t": "配偶；伙伴",
+    "en": "partners for breeding or companions"
+  },
+  "gigantea": {
+    "p": "/dʒaɪˈɡæntiə/",
+    "t": "巨大的（种名）",
+    "en": "giant; used in taxonomic names"
+  },
+  "specieslived": {
+    "p": "/ˈspiːʃiːz lɪvd/",
+    "t": "物种生活（于）",
+    "en": "the species lived"
+  },
+  "palaeontology": {
+    "p": "/ˌpæliɒnˈtɒlədʒi/",
+    "t": "古生物学",
+    "en": "the study of fossils"
+  },
+  "arthropodsalso": {
+    "p": "/ˈɑːθrəpɒdz ˈɔːlsəʊ/",
+    "t": "节肢动物也",
+    "en": "arthropods also"
+  },
+  "underpin": {
+    "p": "/ˌʌndəˈpɪn/",
+    "t": "支撑；构成基础",
+    "en": "to support or form the basis of"
+  },
+  "collapses": {
+    "p": "/kəˈlæpsɪz/",
+    "t": "崩溃；倒塌",
+    "en": "falls down or fails suddenly"
+  },
+  "pesticideexposure": {
+    "p": "/ˈpestɪsaɪd ɪkˈspəʊʒə/",
+    "t": "农药暴露",
+    "en": "exposure to pesticides"
+  },
+  "spindly": {
+    "p": "/ˈspɪndli/",
+    "t": "细长的",
+    "en": "long and thin"
+  },
+  "legspan": {
+    "p": "/ˈleɡspæn/",
+    "t": "腿展",
+    "en": "the span of an animal's legs"
+  },
+  "birdeating": {
+    "p": "/ˈbɜːd iːtɪŋ/",
+    "t": "食鸟的",
+    "en": "that eats birds"
+  },
+  "landdwelling": {
+    "p": "/ˈlænd dwelɪŋ/",
+    "t": "陆栖的",
+    "en": "living on land"
+  },
+  "punga": {
+    "p": "/ˈpʌŋə/",
+    "t": "蕨树（新西兰）",
+    "en": "a New Zealand tree fern"
+  },
+  "beetle": {
+    "p": "/ˈbiːtl/",
+    "t": "甲虫",
+    "en": "an insect with hard wing cases"
+  },
+  "witch": {
+    "p": "/wɪtʃ/",
+    "t": "女巫",
+    "en": "a woman with magical powers"
+  },
+  "orbweaver": {
+    "p": "/ˈɔːbwiːvə/",
+    "t": "园蛛",
+    "en": "a spider that spins orb-shaped webs"
+  },
+  "birdeater": {
+    "p": "/ˈbɜːdiːtə/",
+    "t": "食鸟蛛",
+    "en": "a large spider that preys on birds"
+  },
+  "blondi": {
+    "p": "/ˈblɒndi/",
+    "t": "（种名）布隆迪",
+    "en": "used in taxonomic names"
+  },
+  "fossilise": {
+    "p": "/ˈfɒsɪlaɪz/",
+    "t": "使化石化",
+    "en": "to turn into a fossil"
+  },
+  "outnumber": {
+    "p": "/ˌaʊtˈnʌmbə/",
+    "t": "数量超过",
+    "en": "to be more numerous than"
+  },
+  "dumpster": {
+    "p": "/ˈdʌmpstə/",
+    "t": "大型垃圾箱",
+    "en": "a large container for rubbish"
+  },
+  "finalized": {
+    "p": "/ˈfaɪnəlaɪzd/",
+    "t": "最终确定的",
+    "en": "completed and made final"
+  },
+  "ultraprocessing": {
+    "p": "/ˌʌltrəˈprəʊsesɪŋ/",
+    "t": "超加工",
+    "en": "extensive industrial processing of food"
+  },
+  "squandered": {
+    "p": "/ˈskwɒndəd/",
+    "t": "浪费的",
+    "en": "wasted recklessly"
+  },
+  "performative": {
+    "p": "/pəˈfɔːmətɪv/",
+    "t": "做作的；表演性的",
+    "en": "done for show rather than substance"
+  },
+  "crusades": {
+    "p": "/kruːˈseɪdz/",
+    "t": "运动；十字军",
+    "en": "vigorous campaigns for a cause"
+  },
+  "exempts": {
+    "p": "/ɪɡˈzempts/",
+    "t": "免除",
+    "en": "frees from an obligation"
+  },
+  "lessthanideal": {
+    "p": "/ˌles ðən aɪˈdɪəl/",
+    "t": "不太理想的",
+    "en": "not as good as desired"
+  },
+  "additives": {
+    "p": "/ˈædɪtɪvz/",
+    "t": "添加剂",
+    "en": "substances added to food"
+  },
+  "stigmatize": {
+    "p": "/ˈstɪɡmətaɪz/",
+    "t": "污名化",
+    "en": "to mark as shameful"
+  },
+  "meats": {
+    "p": "/miːts/",
+    "t": "肉类",
+    "en": "kinds of animal flesh as food"
+  },
+  "overconsume": {
+    "p": "/ˌəʊvəkənˈsjuːm/",
+    "t": "过度消费",
+    "en": "to consume too much"
+  },
+  "formulation": {
+    "p": "/ˌfɔːmjʊˈleɪʃn/",
+    "t": "配方；表述",
+    "en": "a prepared mixture or expression"
+  },
+  "sledgehammer": {
+    "p": "/ˈsledʒhæmə/",
+    "t": "大锤",
+    "en": "a large heavy hammer"
+  },
+  "gymnastics": {
+    "p": "/dʒɪmˈnæstɪks/",
+    "t": "体操；智力运作",
+    "en": "physical exercises; mental contortions"
+  },
+  "definitions": {
+    "p": "/ˌdefɪˈnɪʃnz/",
+    "t": "定义",
+    "en": "statements of meaning"
+  },
+  "catchall": {
+    "p": "/ˈkætʃɔːl/",
+    "t": "笼统的；包罗万象的",
+    "en": "covering a wide range of things"
+  },
+  "highfructose": {
+    "p": "/ˌhaɪ ˈfrʌktəʊs/",
+    "t": "高果糖的",
+    "en": "containing much fructose"
+  },
+  "syrup": {
+    "p": "/ˈsɪrəp/",
+    "t": "糖浆",
+    "en": "a thick sweet liquid"
+  },
+  "lecithin": {
+    "p": "/ˈlesɪθɪn/",
+    "t": "卵磷脂",
+    "en": "a fatty substance used as an emulsifier"
+  },
+  "isolates": {
+    "p": "/ˈaɪsəleɪts/",
+    "t": "分离物",
+    "en": "purified extracted proteins or substances"
+  },
+  "scarysounding": {
+    "p": "/ˈskeəri saʊndɪŋ/",
+    "t": "听起来吓人的",
+    "en": "seeming frightening by name"
+  },
+  "dietrelated": {
+    "p": "/ˈdaɪət rɪleɪtɪd/",
+    "t": "与饮食相关的",
+    "en": "connected with diet"
+  },
+  "codify": {
+    "p": "/ˈkəʊdɪfaɪ/",
+    "t": "编纂；系统化",
+    "en": "to arrange into a system"
+  },
+  "agreedupon": {
+    "p": "/əˈɡriːd əpɒn/",
+    "t": "商定的",
+    "en": "settled by mutual consent"
+  },
+  "policymaking": {
+    "p": "/ˈpɒləsi meɪkɪŋ/",
+    "t": "政策制定",
+    "en": "the process of making policy"
+  },
+  "noisy": {
+    "p": "/ˈnɔɪzi/",
+    "t": "嘈杂的；争议多的",
+    "en": "full of noise or contentious"
+  },
+  "plagues": {
+    "p": "/pleɪɡz/",
+    "t": "困扰；瘟疫",
+    "en": "troubles persistently; epidemics"
+  },
+  "overeating": {
+    "p": "/ˌəʊvərˈiːtɪŋ/",
+    "t": "暴食",
+    "en": "eating too much"
+  },
+  "categorizes": {
+    "p": "/ˈkætəɡəraɪzɪz/",
+    "t": "分类",
+    "en": "places into categories"
+  },
+  "formulations": {
+    "p": "/ˌfɔːmjʊˈleɪʃnz/",
+    "t": "配方",
+    "en": "prepared mixtures"
+  },
+  "emulsifiers": {
+    "p": "/ɪˈmʌlsɪfaɪəz/",
+    "t": "乳化剂",
+    "en": "agents that blend oil and water"
+  },
+  "pantry": {
+    "p": "/ˈpæntri/",
+    "t": "食品储藏室",
+    "en": "a room for storing food"
+  },
+  "unworkable": {
+    "p": "/ʌnˈwɜːkəbl/",
+    "t": "不可行的",
+    "en": "not practical to carry out"
+  },
+  "penalize": {
+    "p": "/ˈpiːnəlaɪz/",
+    "t": "处罚",
+    "en": "to impose a penalty on"
+  },
+  "storebought": {
+    "p": "/ˈstɔː bɔːt/",
+    "t": "商店买的",
+    "en": "purchased ready-made from a shop"
+  },
+  "wholegrain": {
+    "p": "/ˈhəʊl ɡreɪn/",
+    "t": "全谷物",
+    "en": "made from unrefined grain"
+  },
+  "yogurts": {
+    "p": "/ˈjɒɡəts/",
+    "t": "酸奶",
+    "en": "fermented milk products"
+  },
+  "milks": {
+    "p": "/mɪlks/",
+    "t": "奶类",
+    "en": "kinds of milk"
+  },
+  "saturated": {
+    "p": "/ˈsætʃəreɪtɪd/",
+    "t": "饱和的",
+    "en": "containing no double bonds; fully soaked"
+  },
+  "unsweetened": {
+    "p": "/ʌnˈswiːtnd/",
+    "t": "未加糖的",
+    "en": "without added sugar"
+  },
+  "lowsugar": {
+    "p": "/ˌləʊ ˈʃʊɡə/",
+    "t": "低糖的",
+    "en": "containing little sugar"
+  },
+  "hummus": {
+    "p": "/ˈhʊməs/",
+    "t": "鹰嘴豆泥",
+    "en": "a dip of chickpeas and tahini"
+  },
+  "deviation": {
+    "p": "/ˌdiːviˈeɪʃn/",
+    "t": "偏离",
+    "en": "a departure from a standard"
+  },
+  "stigmatizing": {
+    "p": "/ˈstɪɡmətaɪzɪŋ/",
+    "t": "污名化的",
+    "en": "marking as shameful"
+  },
+  "thickener": {
+    "p": "/ˈθɪkənə/",
+    "t": "增稠剂",
+    "en": "a substance that thickens"
+  },
+  "betrays": {
+    "p": "/bɪˈtreɪz/",
+    "t": "背叛；显露",
+    "en": "is disloyal to; reveals"
+  },
+  "diseasepromoting": {
+    "p": "/dɪˈziːz prəməʊtɪŋ/",
+    "t": "致病的",
+    "en": "encouraging disease"
+  },
+  "gushers": {
+    "p": "/ˈɡʌʃəz/",
+    "t": "喷涌物",
+    "en": "things that gush out"
+  },
+  "brightly": {
+    "p": "/ˈbraɪtli/",
+    "t": "明亮地",
+    "en": "in a vivid manner"
+  },
+  "colored": {
+    "p": "/ˈkʌləd/",
+    "t": "有颜色的",
+    "en": "having color"
+  },
+  "foodlike": {
+    "p": "/ˈfuːd laɪk/",
+    "t": "类似食品的",
+    "en": "resembling food"
+  },
+  "evocative": {
+    "p": "/ɪˈvɒkətɪv/",
+    "t": "唤起联想的",
+    "en": "bringing strong images to mind"
+  },
+  "nutrient": {
+    "p": "/ˈnjuːtriənt/",
+    "t": "营养素",
+    "en": "a substance providing nourishment"
+  },
+  "hyperpalatability": {
+    "p": "/ˌhaɪpəˌpælətəˈbɪləti/",
+    "t": "超适口性",
+    "en": "extreme appeal to the palate"
+  },
+  "nonultraprocessed": {
+    "p": "/ˌnɒn ˌʌltrəˈprəʊsest/",
+    "t": "非超加工的",
+    "en": "not ultra-processed"
+  },
+  "reformulate": {
+    "p": "/riːˈfɔːmjʊleɪt/",
+    "t": "重新配方",
+    "en": "to devise a new formulation"
+  },
+  "unprocessed": {
+    "p": "/ʌnˈprəʊsest/",
+    "t": "未加工的",
+    "en": "not industrially processed"
+  },
+  "diminishes": {
+    "p": "/dɪˈmɪnɪʃɪz/",
+    "t": "削弱",
+    "en": "makes less"
+  },
+  "validity": {
+    "p": "/vəˈlɪdəti/",
+    "t": "有效性",
+    "en": "the quality of being sound"
+  },
+  "lumps": {
+    "p": "/lʌmps/",
+    "t": " lump；块",
+    "en": "compact masses"
+  },
+  "dissimilar": {
+    "p": "/dɪˈsɪmɪlə/",
+    "t": "不同的",
+    "en": "not alike"
+  },
+  "dietitian": {
+    "p": "/ˌdaɪəˈtɪʃn/",
+    "t": "营养师",
+    "en": "an expert in diet and nutrition"
+  },
+  "counseled": {
+    "p": "/ˈkaʊnsld/",
+    "t": "建议",
+    "en": "gave advice to"
+  },
+  "clown": {
+    "p": "/klaʊn/",
+    "t": "小丑",
+    "en": "a comic performer"
+  },
+  "buttery": {
+    "p": "/ˈbʌtəri/",
+    "t": "黄油般的",
+    "en": "resembling butter"
+  },
+  "granola": {
+    "p": "/ɡrəˈnəʊlə/",
+    "t": "格兰诺拉麦片",
+    "en": "a cereal of oats and nuts"
+  },
+  "undoubtedly": {
+    "p": "/ʌnˈdaʊtɪdli/",
+    "t": "毫无疑问地",
+    "en": "certainly"
+  },
+  "sodas": {
+    "p": "/ˈsəʊdəz/",
+    "t": "汽水",
+    "en": "carbonated soft drinks"
+  },
+  "nitpicking": {
+    "p": "/ˈnɪtpɪkɪŋ/",
+    "t": "吹毛求疵",
+    "en": "petty fault-finding"
+  },
+  "pedantry": {
+    "p": "/ˈpedntri/",
+    "t": "迂腐",
+    "en": "excessive concern with detail"
+  },
+  "misclassification": {
+    "p": "/ˌmɪsˌklæsɪfɪˈkeɪʃn/",
+    "t": "错误分类",
+    "en": "incorrect categorization"
+  },
+  "skirt": {
+    "p": "/skɜːt/",
+    "t": "绕过；裙子",
+    "en": "to avoid; a garment"
+  },
+  "loading": {
+    "p": "/ˈləʊdɪŋ/",
+    "t": "装载",
+    "en": "the act of putting on a load"
+  },
+  "nonupf": {
+    "p": "/ˌnɒn juː piː ˈef/",
+    "t": "非超加工食品",
+    "en": "not ultra-processed food"
+  },
+  "cookies": {
+    "p": "/ˈkʊkiz/",
+    "t": "饼干",
+    "en": "small sweet baked treats"
+  },
+  "dessert": {
+    "p": "/dɪˈzɜːt/",
+    "t": "甜点",
+    "en": "a sweet course after a meal"
+  },
+  "fullfat": {
+    "p": "/ˌfʊl ˈfæt/",
+    "t": "全脂的",
+    "en": "containing all its fat"
+  },
+  "allnatural": {
+    "p": "/ˌɔːl ˈnætʃrəl/",
+    "t": "全天然的",
+    "en": "entirely natural"
+  },
+  "craze": {
+    "p": "/kreɪz/",
+    "t": "狂热；时尚",
+    "en": "a widespread enthusiasm"
+  },
+  "reformulations": {
+    "p": "/ˌriːfɔːmjʊˈleɪʃnz/",
+    "t": "重新配方",
+    "en": "new versions of formulations"
+  },
+  "throats": {
+    "p": "/θrəʊts/",
+    "t": "喉咙",
+    "en": "passages at the back of the mouth"
+  },
+  "unmoored": {
+    "p": "/ʌnˈmʊəd/",
+    "t": "失去依托的",
+    "en": "adrift; without anchor"
+  },
+  "casts": {
+    "p": "/kɑːsts/",
+    "t": "投掷；投射",
+    "en": "throws; projects"
+  },
+  "aspersions": {
+    "p": "/əˈspɜːʃnz/",
+    "t": "诽谤",
+    "en": "disparaging remarks"
+  },
+  "sweeteners": {
+    "p": "/ˈswiːtnəz/",
+    "t": "甜味剂",
+    "en": "substances that sweeten"
+  },
+  "profusion": {
+    "p": "/prəˈfjuːʒn/",
+    "t": "大量",
+    "en": "an abundance"
+  },
+  "caloriedense": {
+    "p": "/ˈkæləri dens/",
+    "t": "高热量密度的",
+    "en": "high in calories per unit"
+  },
+  "scapegoat": {
+    "p": "/ˈskeɪpɡəʊt/",
+    "t": "替罪羊",
+    "en": "one blamed for others' faults"
+  },
+  "cautiously": {
+    "p": "/ˈkɔːʃəsli/",
+    "t": "谨慎地",
+    "en": "in a careful manner"
+  },
+  "worthwhile": {
+    "p": "/ˌwɜːθˈwaɪl/",
+    "t": "值得的",
+    "en": "worth the effort"
+  },
+  "spawned": {
+    "p": "/spɔːnd/",
+    "t": "产生",
+    "en": "gave rise to"
+  },
+  "discouraging": {
+    "p": "/dɪsˈkʌrɪdʒɪŋ/",
+    "t": "令人沮丧的",
+    "en": "causing loss of confidence"
+  },
+  "textures": {
+    "p": "/ˈtekstʃəz/",
+    "t": "质地",
+    "en": "the feel of a surface"
+  },
+  "unfairly": {
+    "p": "/ʌnˈfeəli/",
+    "t": "不公平地",
+    "en": "in an unjust manner"
+  },
+  "demonized": {
+    "p": "/ˈdiːmənaɪzd/",
+    "t": "妖魔化的",
+    "en": "portrayed as evil"
+  },
+  "environmentally": {
+    "p": "/ɪnˌvaɪrənˈmentəli/",
+    "t": "在环境方面",
+    "en": "with regard to the environment"
+  },
+  "foreclosed": {
+    "p": "/fɔːˈkləʊzd/",
+    "t": "排除；取消赎回权",
+    "en": "ruled out; repossessed"
+  },
+  "antiupf": {
+    "p": "/ˌænti juː piː ˈef/",
+    "t": "反超加工食品的",
+    "en": "opposed to ultra-processed food"
+  },
+  "reactionary": {
+    "p": "/riˈækʃənri/",
+    "t": "反动的",
+    "en": "opposing progress"
+  },
+  "uniting": {
+    "p": "/juˈnaɪtɪŋ/",
+    "t": "团结",
+    "en": "bringing together"
   }
 }
