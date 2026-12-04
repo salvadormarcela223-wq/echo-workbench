@@ -13,15 +13,16 @@
 //   L0 时效与可用性（0 token）：真实日期、7 天窗口、未来日期异常、同批标题去重
 //   L1 信息完整   （0 token 三态：完整/残缺/疑似）：长度下限、截断特征、权限墙特征
 //   L2 领域闸     （0 token 三态：命中/不命中/疑似）：六领域词表；食安负向词表命中直接拦
-//   L3 语义闸     （AI，1 次批量）：信息是否充分 + 是否值得读 + 领域标签 + 中文短标题 + 中译摘要
+//   L3 语义闸     （AI，分批判定，每批 l3Batch=25 条循环判完当日全部）：信息是否充分 + 是否值得读 + 领域标签 + 中文短标题 + 中译摘要
+//                  2026-12-04 实测：一次塞 158 条判崩 0 入选，改为分批；同日取消词表直过快速通道
 //
 // 判定结果写回条目：
-//   valve:'pass'    → 进平台（题录）。规则直过的没有中文短标题/中译摘要（0 token 设计如此），前端回退原标题/原摘要
+//   valve:'pass'    → 进平台（题录）。全部条目经 L3 AI 判定（2026-12-04 用户拍板取消词表直过），均带领域标签/中文短标题/中译摘要
 //   不值得/残缺/过期/重复/食安/L3未判定 → 从草稿移除 + 写入 data/valve-discards.jsonl（层标记 L3-pending，可复查）
 //   L3 失败条目「本轮不入选 + 显式告警」，绝不静默放行；若次日源列表仍给出该条会重新进阀重判
 //
 // 用法：
-//   node scripts/valve.mjs          # 完整跑（L3 会调 DeepSeek，全天仅 1 次批量）
+//   node scripts/valve.mjs          # 完整跑（L3 会调 DeepSeek，分批判定当日全部候选）
 //   node scripts/valve.mjs --dry    # 只跑 L0-L2（0 token），疑似留 pending，编排验证专用
 import fs from 'fs';
 import path from 'path';
@@ -31,7 +32,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 // 草稿路径可用环境变量 VALVE_DRAFT_FILE 覆盖（仅测试用；默认真实草稿）
 const DRAFT = process.env.VALVE_DRAFT_FILE || path.join(ROOT, 'data/feed-draft.json');
-const DISCARD_LOG = path.join(ROOT, 'data/valve-discards.jsonl');
+const DISCARD_LOG = process.env.VALVE_DISCARD_FILE || path.join(ROOT, 'data/valve-discards.jsonl');
 const KEY_FILE = process.env.DEEPSEEK_KEY_FILE || 'C:/Users/VOOPOO/Desktop/DeepSeek API.txt';
 const DRY = process.argv.includes('--dry');
 
@@ -194,7 +195,7 @@ async function l3(batch) {
   console.log(`\n===== 情报阀门（框架 v4）===== 候选 ${cands.length} 条${DRY ? '（--dry：只跑 L0-L2，0 token）' : ''}`);
   if (!cands.length) { console.log('（无新候选，阀门直通）'); process.exit(0); }
 
-  const stats = { L0: 0, L1: 0, L2: 0, rulePass: 0, aiPass: 0, pending: 0 };
+  const stats = { L0: 0, L1: 0, L2: 0, aiPass: 0, pending: 0 };
   const seenTitles = new Set();
   // 「同事件多源只留一条」（框架 v3/v4）：草稿里已有的非候选条目标题全部算作已存在，
   // 防止跨天同事件报道（昨天已进一条、今天另一源再发）重复入平台
@@ -215,19 +216,11 @@ async function l3(batch) {
     if (s1 === 'reject') { stats.L1++; continue; }
     const s2 = l2(c);
     if (s2.state === 'reject') { stats.L2++; continue; }
-    if (s1 === 'ok' && s2.state === 'ok') {
-      // 规则直过（0 token）：无中文短标题/中译摘要（设计如此，前端回退原文）
-      c.it.valve = 'pass';
-      c.it.valveHow = 'rule';
-      c.it.domain = s2.domain;
-      c.it.zhTitle = '';
-      c.it.zhSummary = '';
-      stats.rulePass++;
-      continue;
-    }
+    // 2026-12-04 用户拍板：取消「词表直过」快速通道——实测 163 条直过里混入 40 条内部通稿，
+    // 词表命中不等于值得读，全部候选一律交 L3 AI 判「值得读」（服务核心目的：只让有效信息入选）
     toL3.push(c);
   }
-  console.log(`L0 拦 ${stats.L0} · L1 拦 ${stats.L1} · L2 拦 ${stats.L2} · 规则直过 ${stats.rulePass} · 待 L3 语义判定 ${toL3.length}`);
+  console.log(`L0 拦 ${stats.L0} · L1 拦 ${stats.L1} · L2 拦 ${stats.L2} · 待 L3 语义判定 ${toL3.length}`);
 
   if (toL3.length) {
     if (DRY) {
@@ -235,9 +228,23 @@ async function l3(batch) {
       console.log(`--dry：${toL3.length} 条疑似未判定（--dry 不调用 DeepSeek、不改草稿）`);
       stats.pending = toL3.length;
     } else {
-      // 框架 v4 原文：L3 每天最多一次批量 —— 当日全部候选一次判完，不设条数上限（2026-12-02 用户确认，删除此前擅自加的 60 条截断）
-      const byId = await l3(toL3);
-      applyL3(toL3, byId, stats);
+      // 2026-12-04 用户拍板（实测 12-03 一锅端 158 条判崩 0 入选）：分批判定，每批 l3Batch 条
+      // 循环判完当日全部候选——不截断、不丢弃；单批 3 次重试仍失败则该批本轮不入选 + 显式告警
+      const BATCH = CFG.l3Batch || 25;
+      const total = Math.ceil(toL3.length / BATCH);
+      for (let i = 0; i < toL3.length; i += BATCH) {
+        const chunk = toL3.slice(i, i + BATCH);
+        const no = Math.floor(i / BATCH) + 1;
+        console.log(`  L3 批次 ${no}/${total}（${chunk.length} 条）`);
+        let byId = null;
+        try { byId = await l3(chunk); }
+        catch (e) { console.log(`  ⚠️ 第 ${no} 批 3 次重试仍失败：${e.message} → 本批本轮不入选`); }
+        if (byId) {
+          applyL3(chunk, byId, stats);
+        } else {
+          chunk.forEach((c) => { discard(c.it, c.g, 'L3-pending', '本批判定失败（3次重试），本轮不入选'); c.it.__remove = true; stats.pending++; });
+        }
+      }
     }
   }
 
@@ -272,7 +279,7 @@ async function l3(batch) {
 
   // 从草稿移除被拦条目（写丢弃日志，可复查误杀）；--dry 纯预览：不改草稿、不写回
   if (DRY) {
-    console.log(`\n[--dry 预览] 规则直过 ${stats.rulePass} · 待 L3 判定 ${stats.pending} · L0-L2 已拦 ${stats.L0 + stats.L1 + stats.L2}（草稿未改动）`);
+    console.log(`\n[--dry 预览] 待 L3 判定 ${stats.pending} · L0-L2 已拦 ${stats.L0 + stats.L1 + stats.L2}（草稿未改动）`);
     process.exit(0);
   }
   for (const g of ['news', 'insights']) {
@@ -285,7 +292,7 @@ async function l3(batch) {
   }
 
   fs.writeFileSync(DRAFT, JSON.stringify(feed, null, 2), 'utf-8');
-  console.log(`\n阀门完成 → 规则直过 ${stats.rulePass} · AI 放行 ${stats.aiPass} · 未判定不入选 ${stats.pending} · 拦截/丢弃 ${discardLog.length}（明细见 data/valve-discards.jsonl）`);
+  console.log(`\n阀门完成 → AI 放行 ${stats.aiPass} · 未判定不入选 ${stats.pending} · 拦截/丢弃 ${discardLog.length}（明细见 data/valve-discards.jsonl）`);
   if (stats.pending > 0) {
     console.log(`⚠️⚠️ 显式告警：${stats.pending} 条本轮未判定、不入选（多数源列表保留数日，后续轮次会重新进来重判）。绝不静默放行。`);
   }
