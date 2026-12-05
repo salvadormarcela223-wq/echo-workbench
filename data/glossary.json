@@ -77043,5 +77043,85 @@
     "p": "/juˈnaɪtɪŋ/",
     "t": "团结",
     "en": "bringing together"
+  },
+  "rabbi": {
+    "p": "/ˈræbaɪ/",
+    "t": "拉比（犹太教经师）",
+    "en": "a Jewish religious teacher or leader"
+  },
+  "methodical": {
+    "p": "/məˈθɒdɪkəl/",
+    "t": "有条理的，系统的",
+    "en": "done in a careful, systematic way"
+  },
+  "interpretability": {
+    "p": "/ɪnˌtɜːprɪtəˈbɪləti/",
+    "t": "可解释性",
+    "en": "the quality of being able to be explained or understood"
+  },
+  "participated": {
+    "p": "/pɑːˈtɪsɪpeɪtɪd/",
+    "t": "参与了",
+    "en": "took part in an activity"
+  },
+  "biocentrist": {
+    "p": "/ˌbaɪəʊˈsentrɪst/",
+    "t": "生物中心主义者",
+    "en": "a person who believes all living things have equal value"
+  },
+  "likeminded": {
+    "p": "/ˌlaɪkˈmaɪndɪd/",
+    "t": "志同道合的",
+    "en": "having similar opinions or interests"
+  },
+  "snuff": {
+    "p": "/snʌf/",
+    "t": "鼻烟；掐灭（蜡烛）",
+    "en": "powdered tobacco; to extinguish a candle"
+  },
+  "nicely": {
+    "p": "/ˈnaɪsli/",
+    "t": "很好地，令人愉快地",
+    "en": "in a pleasant or satisfactory way"
+  },
+  "transpires": {
+    "p": "/trænˈspaɪəz/",
+    "t": "发生；泄露",
+    "en": "happens; becomes known"
+  },
+  "biocentrists": {
+    "p": "/ˌbaɪəʊˈsentrɪsts/",
+    "t": "生物中心主义者（复数）",
+    "en": "people who believe all living things have equal value"
+  },
+  "biocentrism": {
+    "p": "/ˌbaɪəʊˈsentrɪzəm/",
+    "t": "生物中心主义",
+    "en": "the belief that all living things have equal moral value"
+  },
+  "slave": {
+    "p": "/sleɪv/",
+    "t": "奴隶",
+    "en": "a person who is owned by another and forced to work"
+  },
+  "reinvent": {
+    "p": "/ˌriːɪnˈvent/",
+    "t": "彻底改造，重新发明",
+    "en": "to change something completely or create it anew"
+  },
+  "openended": {
+    "p": "/ˌəʊpənˈendɪd/",
+    "t": "开放式的，无固定答案的",
+    "en": "having no fixed limit or conclusion"
+  },
+  "lastly": {
+    "p": "/ˈlɑːstli/",
+    "t": "最后",
+    "en": "in the final position; finally"
+  },
+  "thyself": {
+    "p": "/ðaɪˈself/",
+    "t": "你自己（古语）",
+    "en": "yourself (archaic)"
   }
 }
