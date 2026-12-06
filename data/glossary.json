@@ -77123,5 +77123,565 @@
     "p": "/ðaɪˈself/",
     "t": "你自己（古语）",
     "en": "yourself (archaic)"
+  },
+  "outpost": {
+    "p": "/ˈaʊtpəʊst/",
+    "t": "前哨；偏远驻地",
+    "en": "a remote military or trading post"
+  },
+  "portable": {
+    "p": "/ˈpɔːtəbl/",
+    "t": "便携的；可移动的",
+    "en": "easily carried or moved"
+  },
+  "reactor": {
+    "p": "/riˈæktə/",
+    "t": "反应堆",
+    "en": "a device for sustaining a nuclear chain reaction"
+  },
+  "sights": {
+    "p": "/saɪts/",
+    "t": "景象；瞄准器",
+    "en": "things seen, or aiming devices"
+  },
+  "inhabiting": {
+    "p": "/ɪnˈhæbɪtɪŋ/",
+    "t": "居住于",
+    "en": "living in or occupying a place"
+  },
+  "trenches": {
+    "p": "/ˈtrentʃɪz/",
+    "t": "沟渠；战壕",
+    "en": "long narrow ditches, especially in warfare"
+  },
+  "plough": {
+    "p": "/plaʊ/",
+    "t": "犁；耕",
+    "en": "a farm tool for turning soil; to turn soil"
+  },
+  "topsoil": {
+    "p": "/ˈtɒpsɔɪl/",
+    "t": "表土",
+    "en": "the upper layer of soil"
+  },
+  "sheet": {
+    "p": "/ʃiːt/",
+    "t": "薄片；床单",
+    "en": "a large thin flat piece or cloth covering"
+  },
+  "inhospitable": {
+    "p": "/ˌɪnhɒˈspɪtəbl/",
+    "t": "荒凉的；不宜居的",
+    "en": "harsh and unfriendly to live in"
+  },
+  "semihidden": {
+    "p": "/ˌsemiˈhɪdn/",
+    "t": "半隐蔽的",
+    "en": "partly concealed"
+  },
+  "vastness": {
+    "p": "/ˈvɑːstnəs/",
+    "t": "辽阔；广袤",
+    "en": "the quality of being extremely large"
+  },
+  "subsurface": {
+    "p": "/ˌsʌbˈsɜːfɪs/",
+    "t": "地表下的",
+    "en": "beneath the surface of the earth"
+  },
+  "atomicpowered": {
+    "p": "/əˈtɒmɪkˌpaʊəd/",
+    "t": "核动力的",
+    "en": "driven by nuclear power"
+  },
+  "sovereign": {
+    "p": "/ˈsɒvrɪn/",
+    "t": "主权的；君主",
+    "en": "having supreme authority; a monarch"
+  },
+  "silos": {
+    "p": "/ˈsaɪləʊz/",
+    "t": "筒仓；发射井",
+    "en": "tall storage structures or missile chambers"
+  },
+  "railway": {
+    "p": "/ˈreɪlweɪ/",
+    "t": "铁路",
+    "en": "a track for trains"
+  },
+  "stretching": {
+    "p": "/ˈstretʃɪŋ/",
+    "t": "延伸；伸展",
+    "en": "extending over an area"
+  },
+  "outlandish": {
+    "p": "/aʊtˈlændɪʃ/",
+    "t": "古怪的；异乎寻常的",
+    "en": "strange and unusual"
+  },
+  "landmass": {
+    "p": "/ˈlændmæs/",
+    "t": "陆块；大片陆地",
+    "en": "a large continuous area of land"
+  },
+  "noncontinental": {
+    "p": "/ˌnɒnkɒntɪˈnentl/",
+    "t": "非大陆的",
+    "en": "not belonging to a continent"
+  },
+  "airbases": {
+    "p": "/ˈeəbeɪsɪz/",
+    "t": "空军基地",
+    "en": "military bases for aircraft"
+  },
+  "floes": {
+    "p": "/fləʊz/",
+    "t": "浮冰",
+    "en": "sheets of floating ice"
+  },
+  "clench": {
+    "p": "/klentʃ/",
+    "t": "紧握；咬紧",
+    "en": "to grip or close tightly"
+  },
+  "austere": {
+    "p": "/ɔːˈstɪə/",
+    "t": "朴素的；严峻的",
+    "en": "severely simple; stern"
+  },
+  "cylinders": {
+    "p": "/ˈsɪlɪndəz/",
+    "t": "圆柱体；气缸",
+    "en": "tube-shaped objects"
+  },
+  "airfreighted": {
+    "p": "/ˈeəfreɪtɪd/",
+    "t": "空运的",
+    "en": "transported by air cargo"
+  },
+  "kilowatt": {
+    "p": "/ˈkɪləwɒt/",
+    "t": "千瓦",
+    "en": "a unit of power equal to 1000 watts"
+  },
+  "topsecret": {
+    "p": "/ˌtɒpˈsiːkrət/",
+    "t": "绝密的",
+    "en": "of the highest secrecy"
+  },
+  "geologist": {
+    "p": "/dʒiˈɒlədʒɪst/",
+    "t": "地质学家",
+    "en": "an expert in the study of rocks and earth"
+  },
+  "archives": {
+    "p": "/ˈɑːkaɪvz/",
+    "t": "档案；档案馆",
+    "en": "collections of historical records"
+  },
+  "broadcaster": {
+    "p": "/ˈbrɔːdkɑːstə/",
+    "t": "广播机构；播音员",
+    "en": "an organization or person that transmits broadcasts"
+  },
+  "siloes": {
+    "p": "/ˈsaɪləʊz/",
+    "t": "筒仓；发射井",
+    "en": "storage towers or missile chambers"
+  },
+  "prying": {
+    "p": "/ˈpraɪɪŋ/",
+    "t": "窥探的；爱打听的",
+    "en": "intrusively curious"
+  },
+  "archived": {
+    "p": "/ˈɑːkaɪvd/",
+    "t": "存档的",
+    "en": "stored in an archive"
+  },
+  "redacted": {
+    "p": "/rɪˈdæktɪd/",
+    "t": "经删改的",
+    "en": "edited to remove sensitive content"
+  },
+  "administered": {
+    "p": "/ədˈmɪnɪstəd/",
+    "t": "管理的；实施的",
+    "en": "managed or put into effect"
+  },
+  "warped": {
+    "p": "/wɔːpt/",
+    "t": "翘曲的；扭曲的",
+    "en": "bent out of shape"
+  },
+  "compressed": {
+    "p": "/kəmˈprest/",
+    "t": "压缩的",
+    "en": "pressed together or reduced in volume"
+  },
+  "unyielding": {
+    "p": "/ʌnˈjiːldɪŋ/",
+    "t": "不屈的；坚硬的",
+    "en": "not giving way; firm"
+  },
+  "dispelled": {
+    "p": "/dɪˈspeld/",
+    "t": "驱散；消除",
+    "en": "driven away or eliminated"
+  },
+  "grasped": {
+    "p": "/ɡrɑːspt/",
+    "t": "抓住；理解",
+    "en": "seized or understood"
+  },
+  "fallout": {
+    "p": "/ˈfɔːlaʊt/",
+    "t": "放射性沉降物；后果",
+    "en": "radioactive debris; adverse consequences"
+  },
+  "bombs": {
+    "p": "/bɒmz/",
+    "t": "炸弹",
+    "en": "explosive devices"
+  },
+  "proceeded": {
+    "p": "/prəˈsiːdɪd/",
+    "t": "继续进行；前往",
+    "en": "went on or moved forward"
+  },
+  "plumbing": {
+    "p": "/ˈplʌmɪŋ/",
+    "t": "管道系统",
+    "en": "the system of pipes for water"
+  },
+  "catering": {
+    "p": "/ˈkeɪtərɪŋ/",
+    "t": "餐饮供应",
+    "en": "the provision of food and drink"
+  },
+  "workspaces": {
+    "p": "/ˈwɜːkspeɪsɪz/",
+    "t": "工作区",
+    "en": "areas set aside for work"
+  },
+  "encased": {
+    "p": "/ɪnˈkeɪst/",
+    "t": "包住的；封装的",
+    "en": "enclosed in a case"
+  },
+  "meteorites": {
+    "p": "/ˈmiːtiəraɪts/",
+    "t": "陨石",
+    "en": "rock fragments that fell from space"
+  },
+  "micrometeorites": {
+    "p": "/ˌmaɪkrəʊˈmiːtiəraɪts/",
+    "t": "微陨石",
+    "en": "tiny particles of space debris"
+  },
+  "subway": {
+    "p": "/ˈsʌbweɪ/",
+    "t": "地铁",
+    "en": "an underground railway"
+  },
+  "tunnelling": {
+    "p": "/ˈtʌnəlɪŋ/",
+    "t": "挖掘隧道",
+    "en": "digging tunnels"
+  },
+  "annex": {
+    "p": "/əˈneks/",
+    "t": "附属建筑；吞并",
+    "en": "an added building; to take over territory"
+  },
+  "impetus": {
+    "p": "/ˈɪmpɪtəs/",
+    "t": "推动力；动力",
+    "en": "a force that drives something forward"
+  },
+  "guarded": {
+    "p": "/ˈɡɑːdɪd/",
+    "t": "受保护的；谨慎的",
+    "en": "protected or cautious"
+  },
+  "reemerged": {
+    "p": "/ˌriːɪˈmɜːdʒd/",
+    "t": "重新出现",
+    "en": "came into view again"
+  },
+  "reactors": {
+    "p": "/riˈæktəz/",
+    "t": "反应堆",
+    "en": "devices sustaining nuclear reactions"
+  },
+  "departed": {
+    "p": "/dɪˈpɑːtɪd/",
+    "t": "离开的；已故的",
+    "en": "left; deceased"
+  },
+  "litres": {
+    "p": "/ˈliːtəz/",
+    "t": "升",
+    "en": "units of volume (metric)"
+  },
+  "gallons": {
+    "p": "/ˈɡælənz/",
+    "t": "加仑",
+    "en": "units of liquid volume"
+  },
+  "foreseeable": {
+    "p": "/fɔːˈsiːəbl/",
+    "t": "可预见的",
+    "en": "able to be predicted"
+  },
+  "meltwater": {
+    "p": "/ˈmeltwɔːtə/",
+    "t": "融水",
+    "en": "water from melted snow or ice"
+  },
+  "plusyear": {
+    "p": "/ˈplʌsjɪə/",
+    "t": "增补年份",
+    "en": "an additional year"
+  },
+  "torch": {
+    "p": "/tɔːtʃ/",
+    "t": "火炬；手电筒",
+    "en": "a portable light; a flaming stick"
+  },
+  "announcing": {
+    "p": "/əˈnaʊnsɪŋ/",
+    "t": "宣布",
+    "en": "making known publicly"
+  },
+  "energetic": {
+    "p": "/ˌenəˈdʒetɪk/",
+    "t": "精力充沛的",
+    "en": "full of energy"
+  },
+  "indefatigable": {
+    "p": "/ˌɪndɪˈfætɪɡəbl/",
+    "t": "不知疲倦的",
+    "en": "tireless; never giving up"
+  },
+  "nowopen": {
+    "p": "/naʊ ˈəʊpən/",
+    "t": "现已开放",
+    "en": "currently open"
+  },
+  "legislator": {
+    "p": "/ˈledʒɪsleɪtə/",
+    "t": "立法者",
+    "en": "a person who makes laws"
+  },
+  "gunsafety": {
+    "p": "/ˈɡʌn ˌseɪfti/",
+    "t": "枪支安全",
+    "en": "measures to prevent gun accidents"
+  },
+  "congressman": {
+    "p": "/ˈkɒŋɡrəsmən/",
+    "t": "国会议员",
+    "en": "a male member of Congress"
+  },
+  "interns": {
+    "p": "/ˈɪntɜːnz/",
+    "t": "实习生",
+    "en": "trainees working for experience"
+  },
+  "passionate": {
+    "p": "/ˈpæʃənət/",
+    "t": "热情的",
+    "en": "showing strong feeling"
+  },
+  "winnable": {
+    "p": "/ˈwɪnəbl/",
+    "t": "可赢的",
+    "en": "able to be won"
+  },
+  "redleaning": {
+    "p": "/ˈred ˌliːnɪŋ/",
+    "t": "倾向共和党的",
+    "en": "leaning toward the Republican Party"
+  },
+  "smarts": {
+    "p": "/smɑːts/",
+    "t": "智慧",
+    "en": "intelligence; cleverness"
+  },
+  "presided": {
+    "p": "/prɪˈzaɪdɪd/",
+    "t": "主持",
+    "en": "was in charge of a meeting"
+  },
+  "overcame": {
+    "p": "/ˌəʊvəˈkeɪm/",
+    "t": "克服",
+    "en": "conquered; got past"
+  },
+  "relentlessly": {
+    "p": "/rɪˈlentləsli/",
+    "t": "无情地；不懈地",
+    "en": "in an unstoppable manner"
+  },
+  "crisscrossed": {
+    "p": "/ˈkrɪskrɒst/",
+    "t": "交叉往返",
+    "en": "moved back and forth across"
+  },
+  "standoffs": {
+    "p": "/ˈstændɒfs/",
+    "t": "僵局",
+    "en": "deadlocks; impasses"
+  },
+  "impeachments": {
+    "p": "/ɪmˈpiːtʃmənts/",
+    "t": "弹劾",
+    "en": "charges of misconduct against officials"
+  },
+  "interregnum": {
+    "p": "/ˌɪntəˈreɡnəm/",
+    "t": "过渡期；空位期",
+    "en": "a period between reigns or governments"
+  },
+  "locus": {
+    "p": "/ˈləʊkəs/",
+    "t": "中心；所在",
+    "en": "a particular place or center"
+  },
+  "lends": {
+    "p": "/lendz/",
+    "t": "借出；增添",
+    "en": "gives temporarily; adds"
+  },
+  "descriptors": {
+    "p": "/dɪˈskrɪptəz/",
+    "t": "描述词",
+    "en": "words that describe something"
+  },
+  "eater": {
+    "p": "/ˈiːtə/",
+    "t": "食者",
+    "en": "one who eats"
+  },
+  "advantageous": {
+    "p": "/ˌædvənˈteɪdʒəs/",
+    "t": "有利的",
+    "en": "giving an advantage"
+  },
+  "mismanaging": {
+    "p": "/ˌmɪsˈmænɪdʒɪŋ/",
+    "t": "管理不善",
+    "en": "managing badly"
+  },
+  "deflected": {
+    "p": "/dɪˈflektɪd/",
+    "t": "使偏转；转移",
+    "en": "turned aside; diverted"
+  },
+  "prolonging": {
+    "p": "/prəˈlɒŋɪŋ/",
+    "t": "延长",
+    "en": "making longer"
+  },
+  "standoff": {
+    "p": "/ˈstændɒf/",
+    "t": "僵局",
+    "en": "a deadlock; an impasse"
+  },
+  "bipartisanship": {
+    "p": "/ˌbaɪˈpɑːtɪzænʃɪp/",
+    "t": "两党合作",
+    "en": "cooperation between two parties"
+  },
+  "ratcheting": {
+    "p": "/ˈrætʃɪtɪŋ/",
+    "t": "逐步加剧",
+    "en": "increasing step by step"
+  },
+  "rearview": {
+    "p": "/ˈrɪəvjuː/",
+    "t": "后视的",
+    "en": "relating to a backward view"
+  },
+  "tactically": {
+    "p": "/ˈtæktɪkli/",
+    "t": "战术上",
+    "en": "in a tactical manner"
+  },
+  "counterproductive": {
+    "p": "/ˌkaʊntəprəˈdʌktɪv/",
+    "t": "适得其反的",
+    "en": "having the opposite effect"
+  },
+  "frustrate": {
+    "p": "/frʌˈstreɪt/",
+    "t": "使沮丧；挫败",
+    "en": "to thwart; to make annoyed"
+  },
+  "disappointments": {
+    "p": "/ˌdɪsəˈpɔɪntmənts/",
+    "t": "失望",
+    "en": "failures to meet hopes"
+  },
+  "unwillingness": {
+    "p": "/ʌnˈwɪlɪŋnəs/",
+    "t": "不情愿",
+    "en": "lack of willingness"
+  },
+  "fruitful": {
+    "p": "/ˈfruːtfl/",
+    "t": "富有成效的",
+    "en": "productive; successful"
+  },
+  "postjanuary": {
+    "p": "/ˌpəʊst ˈdʒænjuəri/",
+    "t": "一月之后的",
+    "en": "after January"
+  },
+  "wrangle": {
+    "p": "/ˈræŋɡl/",
+    "t": "争吵；争论",
+    "en": "to argue; a dispute"
+  },
+  "bolstered": {
+    "p": "/ˈbəʊlstəd/",
+    "t": "支持；增强",
+    "en": "supported; strengthened"
+  },
+  "recalcitrant": {
+    "p": "/rɪˈkælsɪtrənt/",
+    "t": "不服从的",
+    "en": "stubbornly disobedient"
+  },
+  "dissenters": {
+    "p": "/dɪˈsentəz/",
+    "t": "持异议者",
+    "en": "people who disagree"
+  },
+  "resented": {
+    "p": "/rɪˈzentɪd/",
+    "t": "怨恨",
+    "en": "felt bitter about"
+  },
+  "dashing": {
+    "p": "/ˈdæʃɪŋ/",
+    "t": "潇洒的；猛冲",
+    "en": "stylish; rushing"
+  },
+  "grumbled": {
+    "p": "/ˈɡrʌmbld/",
+    "t": "抱怨",
+    "en": "complained quietly"
+  },
+  "scaledback": {
+    "p": "/ˌskeɪld ˈbæk/",
+    "t": "缩减的",
+    "en": "reduced in size"
+  },
+  "hailed": {
+    "p": "/heɪld/",
+    "t": "赞扬；招呼",
+    "en": "praised; greeted"
   }
 }
