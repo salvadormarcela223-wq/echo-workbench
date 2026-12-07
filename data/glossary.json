@@ -77683,5 +77683,475 @@
     "p": "/heɪld/",
     "t": "赞扬；招呼",
     "en": "praised; greeted"
+  },
+  "permafrost": {
+    "p": "/ˈpɜːməfrɒst/",
+    "t": "永久冻土",
+    "en": "permanently frozen ground"
+  },
+  "sinkholes": {
+    "p": "/ˈsɪŋkhəʊlz/",
+    "t": "天坑；塌陷坑",
+    "en": "holes formed by collapse of the surface"
+  },
+  "thaws": {
+    "p": "/θɔːz/",
+    "t": "解冻；融化",
+    "en": "becomes liquid or soft after freezing"
+  },
+  "clogging": {
+    "p": "/ˈklɒɡɪŋ/",
+    "t": "堵塞",
+    "en": "blocking or obstructing"
+  },
+  "quilts": {
+    "p": "/kwɪlts/",
+    "t": "被子",
+    "en": "thick warm bed coverings"
+  },
+  "unsightly": {
+    "p": "/ʌnˈsaɪtli/",
+    "t": "难看的",
+    "en": "unpleasant to look at"
+  },
+  "gouge": {
+    "p": "/ɡaʊdʒ/",
+    "t": "凿；挖出",
+    "en": "cut or scoop out"
+  },
+  "frosty": {
+    "p": "/ˈfrɒsti/",
+    "t": "结霜的；严寒的",
+    "en": "covered with frost; very cold"
+  },
+  "tundra": {
+    "p": "/ˈtʌndrə/",
+    "t": "冻原；苔原",
+    "en": "vast treeless Arctic region"
+  },
+  "steep": {
+    "p": "/stiːp/",
+    "t": "陡峭的",
+    "en": "rising or falling sharply"
+  },
+  "sloped": {
+    "p": "/sləʊpt/",
+    "t": "倾斜的",
+    "en": "inclined; slanting"
+  },
+  "slump": {
+    "p": "/slʌmp/",
+    "t": "塌陷；下滑",
+    "en": "fall or sink suddenly"
+  },
+  "heats": {
+    "p": "/hiːts/",
+    "t": "加热；变热",
+    "en": "makes or becomes hot"
+  },
+  "prehistoric": {
+    "p": "/ˌpriːhɪˈstɒrɪk/",
+    "t": "史前的",
+    "en": "belonging to the time before recorded history"
+  },
+  "slumps": {
+    "p": "/slʌmps/",
+    "t": "塌陷处；骤降",
+    "en": "sudden falls or sinkings"
+  },
+  "toxins": {
+    "p": "/ˈtɒksɪnz/",
+    "t": "毒素",
+    "en": "poisonous substances"
+  },
+  "hauled": {
+    "p": "/hɔːld/",
+    "t": "拖运；拉",
+    "en": "pulled or transported with effort"
+  },
+  "hairylooking": {
+    "p": "/ˈheəri ˈlʊkɪŋ/",
+    "t": "毛茸茸的",
+    "en": "appearing hairy"
+  },
+  "blankets": {
+    "p": "/ˈblæŋkɪts/",
+    "t": "毯子；覆盖层",
+    "en": "coverings; thick layers"
+  },
+  "everquickening": {
+    "p": "/ˌevəˈkwɪkənɪŋ/",
+    "t": "不断加快的",
+    "en": "becoming ever faster"
+  },
+  "thawing": {
+    "p": "/ˈθɔːɪŋ/",
+    "t": "融化；解冻",
+    "en": "becoming liquid or soft after freezing"
+  },
+  "gouged": {
+    "p": "/ɡaʊdʒd/",
+    "t": "凿出的；挖出的",
+    "en": "cut or scooped out"
+  },
+  "adjunct": {
+    "p": "/ˈædʒʌŋkt/",
+    "t": "附属物；附加物",
+    "en": "something added but not essential"
+  },
+  "startup": {
+    "p": "/ˈstɑːtʌp/",
+    "t": "初创公司",
+    "en": "newly established business"
+  },
+  "woody": {
+    "p": "/ˈwʊdi/",
+    "t": "木质的；树木茂密的",
+    "en": "relating to wood; covered with trees"
+  },
+  "shavings": {
+    "p": "/ˈʃeɪvɪŋz/",
+    "t": "刨花；碎屑",
+    "en": "thin pieces shaved off"
+  },
+  "biodegradable": {
+    "p": "/ˌbaɪəʊdɪˈɡreɪdəbl/",
+    "t": "可生物降解的",
+    "en": "able to be decomposed by bacteria"
+  },
+  "sediment": {
+    "p": "/ˈsedɪmənt/",
+    "t": "沉积物",
+    "en": "matter that settles to the bottom"
+  },
+  "planted": {
+    "p": "/ˈplɑːntɪd/",
+    "t": "种植的",
+    "en": "placed in the ground to grow"
+  },
+  "degrading": {
+    "p": "/dɪˈɡreɪdɪŋ/",
+    "t": "退化的；降解的",
+    "en": "declining in quality; breaking down"
+  },
+  "fibreoptic": {
+    "p": "/ˌfaɪbərˈɒptɪk/",
+    "t": "光纤的",
+    "en": "relating to optical fibres"
+  },
+  "calculating": {
+    "p": "/ˈkælkjuleɪtɪŋ/",
+    "t": "计算的；精明的",
+    "en": "computing; scheming"
+  },
+  "timelapse": {
+    "p": "/ˈtaɪm læps/",
+    "t": "延时（摄影）",
+    "en": "photography of slow processes at sped-up rate"
+  },
+  "gargantuan": {
+    "p": "/ɡɑːˈɡæntjuən/",
+    "t": "巨大的",
+    "en": "enormous"
+  },
+  "megaslump": {
+    "p": "/ˈmeɡəslʌmp/",
+    "t": "巨型塌陷",
+    "en": "very large collapsed depression"
+  },
+  "likening": {
+    "p": "/ˈlaɪkənɪŋ/",
+    "t": "把…比作",
+    "en": "comparing to"
+  },
+  "wellchosen": {
+    "p": "/ˌwel ˈtʃəʊzən/",
+    "t": "精心挑选的",
+    "en": "carefully selected"
+  },
+  "geographer": {
+    "p": "/dʒiˈɒɡrəfə/",
+    "t": "地理学家",
+    "en": "expert in geography"
+  },
+  "analyses": {
+    "p": "/əˈnæləsiːz/",
+    "t": "分析（复数/动词）",
+    "en": "examinations; examines in detail"
+  },
+  "permafrosts": {
+    "p": "/ˈpɜːməfrɒsts/",
+    "t": "永久冻土（复数）",
+    "en": "areas of permanently frozen ground"
+  },
+  "smalltomediumsized": {
+    "p": "/ˌsmɔːl tə ˈmiːdiəm saɪzd/",
+    "t": "中小型的",
+    "en": "of small to medium size"
+  },
+  "outstrip": {
+    "p": "/ˌaʊtˈstrɪp/",
+    "t": "超过",
+    "en": "surpass"
+  },
+  "blanketing": {
+    "p": "/ˈblæŋkɪtɪŋ/",
+    "t": "覆盖",
+    "en": "covering thickly"
+  },
+  "underlines": {
+    "p": "/ˌʌndəˈlaɪnz/",
+    "t": "强调",
+    "en": "emphasizes"
+  },
+  "wholeheartedly": {
+    "p": "/ˌhəʊlˈhɑːtɪdli/",
+    "t": "全心全意地",
+    "en": "with complete sincerity"
+  },
+  "skidoos": {
+    "p": "/ˈskiːduːz/",
+    "t": "雪地摩托",
+    "en": "motorized snow vehicles"
+  },
+  "waterways": {
+    "p": "/ˈwɔːtəweɪz/",
+    "t": "水道",
+    "en": "rivers and canals"
+  },
+  "dumps": {
+    "p": "/dʌmps/",
+    "t": "垃圾场；倾倒",
+    "en": "rubbish sites; puts down carelessly"
+  },
+  "catchments": {
+    "p": "/ˈkætʃmənts/",
+    "t": "集水区",
+    "en": "areas draining into a river"
+  },
+  "pollutes": {
+    "p": "/pəˈluːts/",
+    "t": "污染",
+    "en": "contaminates"
+  },
+  "retreat": {
+    "p": "/rɪˈtriːt/",
+    "t": "退缩；撤退",
+    "en": "withdraw"
+  },
+  "hastening": {
+    "p": "/ˈheɪsənɪŋ/",
+    "t": "加速",
+    "en": "speeding up"
+  },
+  "sequestering": {
+    "p": "/sɪˈkwestərɪŋ/",
+    "t": "封存；隔离",
+    "en": "isolating or storing away"
+  },
+  "nitrous": {
+    "p": "/ˈnaɪtrəs/",
+    "t": "亚硝的；含氮的",
+    "en": "relating to nitrogen"
+  },
+  "oxide": {
+    "p": "/ˈɒksaɪd/",
+    "t": "氧化物",
+    "en": "compound of oxygen with another element"
+  },
+  "tipped": {
+    "p": "/tɪpt/",
+    "t": "使倾斜； tipped",
+    "en": "caused to lean or overturn"
+  },
+  "contributor": {
+    "p": "/kənˈtrɪbjətə/",
+    "t": "促成因素；贡献者",
+    "en": "one that contributes"
+  },
+  "doggedly": {
+    "p": "/ˈdɒɡɪdli/",
+    "t": "顽强地",
+    "en": "with stubborn determination"
+  },
+  "underclass": {
+    "p": "/ˈʌndəklɑːs/",
+    "t": "下层阶级",
+    "en": "a social class of people below the poverty line"
+  },
+  "repulsion": {
+    "p": "/rɪˈpʌlʃn/",
+    "t": "厌恶；排斥",
+    "en": "a strong feeling of dislike or disgust"
+  },
+  "responsibly": {
+    "p": "/rɪˈspɒnsəbli/",
+    "t": "负责地",
+    "en": "in a way that shows responsibility"
+  },
+  "divests": {
+    "p": "/daɪˈvests/",
+    "t": "剥离；脱去",
+    "en": "deprives or strips of something; sells off assets"
+  },
+  "trope": {
+    "p": "/trəʊp/",
+    "t": "比喻；修辞格",
+    "en": "a figurative or metaphorical use of a word or phrase"
+  },
+  "unemployable": {
+    "p": "/ˌʌnɪmˈplɔɪəbl/",
+    "t": "不宜雇佣的",
+    "en": "not having the skills or qualities needed to get a job"
+  },
+  "coffers": {
+    "p": "/ˈkɒfəz/",
+    "t": "金库；资金",
+    "en": "strongboxes for holding money; funds or reserves"
+  },
+  "automates": {
+    "p": "/ˈɔːtəmeɪts/",
+    "t": "使自动化",
+    "en": "makes a process operate by automatic means"
+  },
+  "concedes": {
+    "p": "/kənˈsiːdz/",
+    "t": "承认；让步",
+    "en": "admits or acknowledges as true; yields"
+  },
+  "obviated": {
+    "p": "/ˈɒbvieɪtɪd/",
+    "t": "消除；避免",
+    "en": "removed or prevented a difficulty or need"
+  },
+  "inspection": {
+    "p": "/ɪnˈspekʃn/",
+    "t": "检查；视察",
+    "en": "careful examination or scrutiny"
+  },
+  "pinned": {
+    "p": "/pɪnd/",
+    "t": "固定住；钉住",
+    "en": "fastened or held firmly in place"
+  },
+  "debugging": {
+    "p": "/ˌdiːˈbʌɡɪŋ/",
+    "t": "调试；除错",
+    "en": "the process of finding and removing errors from software"
+  },
+  "fortes": {
+    "p": "/ˈfɔːteɪz/",
+    "t": "长处；强项",
+    "en": "things at which a person excels"
+  },
+  "subsumed": {
+    "p": "/səbˈsjuːmd/",
+    "t": "归入；包含",
+    "en": "included or absorbed within something larger"
+  },
+  "gamely": {
+    "p": "/ˈɡeɪmli/",
+    "t": "勇敢地；不屈地",
+    "en": "in a brave or spirited manner"
+  },
+  "workflows": {
+    "p": "/ˈwɜːkfləʊz/",
+    "t": "工作流程",
+    "en": "sequences of processes through which work passes"
+  },
+  "complementary": {
+    "p": "/ˌkɒmplɪˈmentri/",
+    "t": "互补的",
+    "en": "combining to form a complete whole"
+  },
+  "pervades": {
+    "p": "/pəˈveɪdz/",
+    "t": "弥漫；渗透",
+    "en": "spreads through and is present throughout"
+  },
+  "braindulled": {
+    "p": "/ˈbreɪndʌld/",
+    "t": "头脑迟钝的",
+    "en": "having a dulled or numbed mind"
+  },
+  "virtuedulled": {
+    "p": "/ˈvɜːtʃuːdʌld/",
+    "t": "美德钝化的",
+    "en": "having one's virtue or moral sense dulled"
+  },
+  "deferring": {
+    "p": "/dɪˈfɜːrɪŋ/",
+    "t": "推迟；延期",
+    "en": "putting off to a later time; postponing"
+  },
+  "shortcuts": {
+    "p": "/ˈʃɔːtkʌts/",
+    "t": "捷径",
+    "en": "quicker or more direct routes or methods"
+  },
+  "endangering": {
+    "p": "/ɪnˈdeɪndʒərɪŋ/",
+    "t": "危及；使遭危险",
+    "en": "putting in danger or at risk"
+  },
+  "chipmaker": {
+    "p": "/ˈtʃɪpmeɪkə/",
+    "t": "芯片制造商",
+    "en": "a company that manufactures computer chips"
+  },
+  "customization": {
+    "p": "/ˌkʌstəmaɪˈzeɪʃn/",
+    "t": "定制",
+    "en": "the act of modifying to suit a particular customer"
+  },
+  "swear": {
+    "p": "/sweə/",
+    "t": "发誓；咒骂",
+    "en": "make a solemn promise or use offensive language"
+  },
+  "purity": {
+    "p": "/ˈpjʊərəti/",
+    "t": "纯洁；纯净",
+    "en": "the state of being free from contamination or moral taint"
+  },
+  "objectionable": {
+    "p": "/əbˈdʒekʃənəbl/",
+    "t": "令人反感的",
+    "en": "arousing disapproval or dislike"
+  },
+  "uneasy": {
+    "p": "/ʌnˈiːzi/",
+    "t": "不安的",
+    "en": "feeling anxious or uncomfortable"
+  },
+  "repent": {
+    "p": "/rɪˈpent/",
+    "t": "悔悟；后悔",
+    "en": "feel sincere regret about one's wrongdoing"
+  },
+  "penance": {
+    "p": "/ˈpenəns/",
+    "t": "苦修；赎罪",
+    "en": "voluntary self-punishment to express sorrow for sin"
+  },
+  "mindlike": {
+    "p": "/ˈmaɪndlaɪk/",
+    "t": "类似心智的",
+    "en": "resembling or characteristic of a mind"
+  },
+  "meditation": {
+    "p": "/ˌmedɪˈteɪʃn/",
+    "t": "冥想；沉思",
+    "en": "the practice of focusing the mind for spiritual or calm purposes"
+  },
+  "hinterlands": {
+    "p": "/ˈhɪntəlændz/",
+    "t": "腹地；内地",
+    "en": "remote areas far from cities or coasts"
+  },
+  "daughters": {
+    "p": "/ˈdɔːtəz/",
+    "t": "女儿们",
+    "en": "female children in relation to their parents"
   }
 }
