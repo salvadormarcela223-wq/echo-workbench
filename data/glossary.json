@@ -78153,5 +78153,385 @@
     "p": "/ˈdɔːtəz/",
     "t": "女儿们",
     "en": "female children in relation to their parents"
+  },
+  "tankers": {
+    "p": "/ˈtæŋkəz/",
+    "t": "油轮；罐车（复数）",
+    "en": "ships or vehicles that carry liquids in bulk"
+  },
+  "predawn": {
+    "p": "/ˌpriːˈdɔːn/",
+    "t": "黎明前的",
+    "en": "before dawn; in the period before sunrise"
+  },
+  "commandoes": {
+    "p": "/kəˈmɑːndəʊz/",
+    "t": "突击队员（复数）",
+    "en": "members of a commando unit"
+  },
+  "fastroped": {
+    "p": "/ˈfɑːstrəʊpt/",
+    "t": "快速索降的",
+    "en": "descended by fast rope from a helicopter"
+  },
+  "helicopters": {
+    "p": "/ˈhelɪkɒptəz/",
+    "t": "直升机（复数）",
+    "en": "aircraft with rotating overhead blades"
+  },
+  "tanker": {
+    "p": "/ˈtæŋkə/",
+    "t": "油轮；罐车",
+    "en": "a ship or vehicle that carries liquids in bulk"
+  },
+  "armada": {
+    "p": "/ɑːˈmɑːdə/",
+    "t": "舰队",
+    "en": "a large fleet of ships"
+  },
+  "opaque": {
+    "p": "/əʊˈpeɪk/",
+    "t": "不透明的；晦涩的",
+    "en": "not transparent; hard to understand"
+  },
+  "spills": {
+    "p": "/spɪlz/",
+    "t": "溢出；泄漏（复数/动词）",
+    "en": "accidental overflows or leaks of liquid"
+  },
+  "catandmouse": {
+    "p": "/ˌkæt ən ˈmaʊs/",
+    "t": "猫捉老鼠式的",
+    "en": "a situation of chasing and evading"
+  },
+  "voyage": {
+    "p": "/ˈvɔɪɪdʒ/",
+    "t": "航行；旅程",
+    "en": "a long journey by sea or in space"
+  },
+  "dataintelligence": {
+    "p": "/ˈdeɪtə ɪnˌtelɪdʒəns/",
+    "t": "数据情报",
+    "en": "intelligence derived from data analysis"
+  },
+  "timescale": {
+    "p": "/ˈtaɪmskeɪl/",
+    "t": "时间尺度；期限",
+    "en": "the period over which something happens"
+  },
+  "spoofing": {
+    "p": "/ˈspuːfɪŋ/",
+    "t": "欺骗；伪造（信号/身份）",
+    "en": "faking or deceiving, esp. signals or identity"
+  },
+  "tightlipped": {
+    "p": "/ˌtaɪtˈlɪpt/",
+    "t": "守口如瓶的",
+    "en": "unwilling to speak or give information"
+  },
+  "maritimeintelligence": {
+    "p": "/ˈmærɪtaɪm ɪnˌtelɪdʒəns/",
+    "t": "海事情报",
+    "en": "intelligence relating to the sea and shipping"
+  },
+  "cargoes": {
+    "p": "/ˈkɑːɡəʊz/",
+    "t": "货物（复数）",
+    "en": "loads of goods carried by ship or vehicle"
+  },
+  "untapped": {
+    "p": "/ˌʌnˈtæpt/",
+    "t": "未开发的；未利用的",
+    "en": "not yet used or exploited"
+  },
+  "matured": {
+    "p": "/məˈtʃʊəd/",
+    "t": "成熟的；到期",
+    "en": "fully developed; reached maturity"
+  },
+  "hallucinations": {
+    "p": "/həˌluːsɪˈneɪʃənz/",
+    "t": "幻觉（复数）",
+    "en": "perceptions of things that are not real"
+  },
+  "bespoke": {
+    "p": "/bɪˈspəʊk/",
+    "t": "定制的",
+    "en": "made to order for a particular customer"
+  },
+  "hallucinate": {
+    "p": "/həˈluːsɪneɪt/",
+    "t": "产生幻觉",
+    "en": "to perceive something that is not there"
+  },
+  "twopronged": {
+    "p": "/ˌtuːˈprɒŋd/",
+    "t": "双管齐下的",
+    "en": "having two parts or approaches"
+  },
+  "minimisation": {
+    "p": "/ˌmɪnɪmaɪˈzeɪʃən/",
+    "t": "最小化",
+    "en": "the act of reducing to the smallest amount"
+  },
+  "presents": {
+    "p": "/prɪˈzents/",
+    "t": "呈现；提出（动词）",
+    "en": "shows or offers for attention"
+  },
+  "vesselloading": {
+    "p": "/ˈvesl ˈləʊdɪŋ/",
+    "t": "船舶装载",
+    "en": "the loading of a vessel"
+  },
+  "conceal": {
+    "p": "/kənˈsiːl/",
+    "t": "隐藏；隐瞒",
+    "en": "to hide or keep from view"
+  },
+  "identities": {
+    "p": "/aɪˈdentɪtiz/",
+    "t": "身份（复数）",
+    "en": "who or what a person or thing is"
+  },
+  "sneaky": {
+    "p": "/ˈsniːki/",
+    "t": "偷偷摸摸的；狡猾的",
+    "en": "acting in a secret or deceitful way"
+  },
+  "crews": {
+    "p": "/kruːz/",
+    "t": "船员；机组人员（复数）",
+    "en": "groups of people working on a ship or aircraft"
+  },
+  "repaint": {
+    "p": "/ˌriːˈpeɪnt/",
+    "t": "重新涂漆",
+    "en": "to paint again"
+  },
+  "decks": {
+    "p": "/deks/",
+    "t": "甲板（复数）",
+    "en": "the floors of a ship"
+  },
+  "redundant": {
+    "p": "/rɪˈdʌndənt/",
+    "t": "多余的；冗余的",
+    "en": "no longer needed; superfluous"
+  },
+  "broadcasting": {
+    "p": "/ˈbrɔːdkɑːstɪŋ/",
+    "t": "广播；播送",
+    "en": "transmitting information by radio or TV"
+  },
+  "shiptoship": {
+    "p": "/ˌʃɪp tə ˈʃɪp/",
+    "t": "船对船的",
+    "en": "from one ship to another"
+  },
+  "transfers": {
+    "p": "/ˈtrænsfɜːz/",
+    "t": "转移；转让（复数/动词）",
+    "en": "acts of moving something from one place to another"
+  },
+  "nonsanctioned": {
+    "p": "/ˌnɒnˈsæŋkʃənd/",
+    "t": "未经批准的；未受制裁的",
+    "en": "not officially approved or authorized"
+  },
+  "commodities": {
+    "p": "/kəˈmɒdɪtiz/",
+    "t": "商品（复数）",
+    "en": "goods that can be bought and sold"
+  },
+  "cowardly": {
+    "p": "/ˈkaʊədli/",
+    "t": "懦弱的；胆小的",
+    "en": "lacking courage; easily frightened"
+  },
+  "spineless": {
+    "p": "/ˈspaɪnləs/",
+    "t": "没骨气的；懦弱的",
+    "en": "lacking courage or determination"
+  },
+  "pirates": {
+    "p": "/ˈpaɪrəts/",
+    "t": "海盗（复数）",
+    "en": "people who attack and rob ships at sea"
+  },
+  "naught": {
+    "p": "/nɔːt/",
+    "t": "零；无",
+    "en": "nothing; zero"
+  },
+  "boils": {
+    "p": "/bɔɪlz/",
+    "t": "沸腾； boils  boils  boils（动词）",
+    "en": "heats to boiling point; (of liquid) bubbles with heat"
+  },
+  "domino": {
+    "p": "/ˈdɒmɪnəʊ/",
+    "t": "多米诺骨牌",
+    "en": "a small rectangular block used in dominoes"
+  },
+  "speculatedabout": {
+    "p": "/ˈspekjuleɪtɪd əˈbaʊt/",
+    "t": "猜测，推测",
+    "en": "guessed or theorized about"
+  },
+  "contention": {
+    "p": "/kənˈtenʃn/",
+    "t": "争论；论点",
+    "en": "heated disagreement; an assertion"
+  },
+  "tealeaf": {
+    "p": "/ˈtiːliːf/",
+    "t": "茶叶",
+    "en": "a dried leaf of tea"
+  },
+  "reenergized": {
+    "p": "/ˌriːˈenədʒaɪzd/",
+    "t": "重新充满活力",
+    "en": "given fresh energy again"
+  },
+  "establishmentbacked": {
+    "p": "/ɪˈstæblɪʃmənt bækt/",
+    "t": "建制派支持的",
+    "en": "supported by the establishment"
+  },
+  "divergence": {
+    "p": "/daɪˈvɜːdʒəns/",
+    "t": "分歧；偏离",
+    "en": "a difference or departure from a norm"
+  },
+  "leftaffiliated": {
+    "p": "/left əˈfɪlieɪtɪd/",
+    "t": "与左翼有关的",
+    "en": "associated with the political left"
+  },
+  "incentivized": {
+    "p": "/ɪnˈsentɪvaɪzd/",
+    "t": "激励的",
+    "en": "motivated by incentives"
+  },
+  "antibillionaire": {
+    "p": "/ˌæntiˌbɪljəˈneə/",
+    "t": "反亿万富翁的",
+    "en": "opposed to billionaires"
+  },
+  "topple": {
+    "p": "/ˈtɒpl/",
+    "t": "推翻；倒下",
+    "en": "to overthrow or fall over"
+  },
+  "volunteered": {
+    "p": "/ˌvɒlənˈtɪəd/",
+    "t": "自愿做",
+    "en": "offered to do something willingly"
+  },
+  "destroys": {
+    "p": "/dɪˈstrɔɪz/",
+    "t": "摧毁",
+    "en": "ruins or demolishes"
+  },
+  "squabbling": {
+    "p": "/ˈskwɒblɪŋ/",
+    "t": "争吵",
+    "en": "petty quarrelling"
+  },
+  "stadiums": {
+    "p": "/ˈsteɪdiəmz/",
+    "t": "体育场",
+    "en": "large sports arenas"
+  },
+  "editorinchief": {
+    "p": "/ˈedɪtər ɪn tʃiːf/",
+    "t": "主编",
+    "en": "the chief editor"
+  },
+  "sworn": {
+    "p": "/swɔːn/",
+    "t": "宣誓的",
+    "en": "bound by oath"
+  },
+  "transformational": {
+    "p": "/ˌtrænsfəˈmeɪʃənl/",
+    "t": "变革性的",
+    "en": "causing major change"
+  },
+  "distraught": {
+    "p": "/dɪˈstrɔːt/",
+    "t": "心烦意乱的",
+    "en": "extremely upset or agitated"
+  },
+  "disillusioned": {
+    "p": "/ˌdɪsɪˈluːʒnd/",
+    "t": "幻想破灭的",
+    "en": "disappointed from having lost faith"
+  },
+  "backer": {
+    "p": "/ˈbækə/",
+    "t": "支持者",
+    "en": "a supporter or sponsor"
+  },
+  "cochair": {
+    "p": "/ˌkəʊˈtʃeə/",
+    "t": "联合主席",
+    "en": "a joint chairperson"
+  },
+  "knack": {
+    "p": "/næk/",
+    "t": "诀窍",
+    "en": "a natural skill or aptitude"
+  },
+  "coauthoring": {
+    "p": "/kəʊˈɔːθərɪŋ/",
+    "t": "合著",
+    "en": "writing jointly with another"
+  },
+  "disinterest": {
+    "p": "/dɪsˈɪntrəst/",
+    "t": "不感兴趣；无私",
+    "en": "lack of interest; impartiality"
+  },
+  "yearning": {
+    "p": "/ˈjɜːnɪŋ/",
+    "t": "渴望",
+    "en": "a strong longing"
+  },
+  "endorsements": {
+    "p": "/ɪnˈdɔːsmənts/",
+    "t": "支持；背书",
+    "en": "public approvals or supports"
+  },
+  "pluggedin": {
+    "p": "/plʌɡd ɪn/",
+    "t": "消息灵通的；联网的",
+    "en": "well connected or connected to power"
+  },
+  "debates": {
+    "p": "/dɪˈbeɪts/",
+    "t": "辩论",
+    "en": "formal discussions of opposing views"
+  },
+  "scramble": {
+    "p": "/ˈskræmbl/",
+    "t": "争抢；攀爬",
+    "en": "to move hurriedly or struggle for"
+  },
+  "powerbroker": {
+    "p": "/ˈpaʊəˌbrəʊkə/",
+    "t": "权力掮客",
+    "en": "a person who influences decisions behind the scenes"
+  },
+  "opportunistically": {
+    "p": "/ˌɒpətjuːˈnɪstɪkli/",
+    "t": "机会主义地",
+    "en": "in a self-serving, exploitative manner"
+  },
+  "rewriting": {
+    "p": "/ˌriːˈraɪtɪŋ/",
+    "t": "重写",
+    "en": "writing again or revising"
   }
 }
