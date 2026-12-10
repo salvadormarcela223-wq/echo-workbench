@@ -78533,5 +78533,145 @@
     "p": "/ˌriːˈraɪtɪŋ/",
     "t": "重写",
     "en": "writing again or revising"
+  },
+  "downcast": {
+    "p": "/ˈdaʊnkɑːst/",
+    "t": "沮丧的；向下看的",
+    "en": "feeling sad or depressed; directed downwards"
+  },
+  "solitude": {
+    "p": "/ˈsɒlɪtjuːd/",
+    "t": "独处；孤独",
+    "en": "the state of being alone"
+  },
+  "prophecies": {
+    "p": "/ˈprɒfəsiz/",
+    "t": "预言（复数）",
+    "en": "predictions of future events"
+  },
+  "framings": {
+    "p": "/ˈfreɪmɪŋz/",
+    "t": "框架；构架方式（复数）",
+    "en": "ways of presenting or structuring something"
+  },
+  "reframing": {
+    "p": "/ˌriːˈfreɪmɪŋ/",
+    "t": "重新框定；重新表述",
+    "en": "presenting something in a new way"
+  },
+  "reappraisal": {
+    "p": "/ˌriːəˈpreɪzl/",
+    "t": "重新评估",
+    "en": "a fresh assessment of something"
+  },
+  "questionnaires": {
+    "p": "/ˌkwestʃəˈneəz/",
+    "t": "问卷（复数）",
+    "en": "sets of written questions for gathering information"
+  },
+  "paints": {
+    "p": "/peɪnts/",
+    "t": "绘画；油漆（第三人称单数）",
+    "en": "applies paint; depicts"
+  },
+  "meditating": {
+    "p": "/ˈmedɪteɪtɪŋ/",
+    "t": "冥想；沉思",
+    "en": "engaging in deep thought or meditation"
+  },
+  "comprise": {
+    "p": "/kəmˈpraɪz/",
+    "t": "包括；由…组成",
+    "en": "to consist of; to be made up of"
+  },
+  "unrecognised": {
+    "p": "/ʌnˈrekəɡnaɪzd/",
+    "t": "未被承认的；未被认出的",
+    "en": "not acknowledged or identified"
+  },
+  "sociability": {
+    "p": "/ˌsəʊʃəˈbɪləti/",
+    "t": "社交性；合群",
+    "en": "the quality of being sociable"
+  },
+  "introspection": {
+    "p": "/ˌɪntrəˈspekʃn/",
+    "t": "内省；自我反省",
+    "en": "examination of one's own thoughts and feelings"
+  },
+  "mindsets": {
+    "p": "/ˈmaɪndsets/",
+    "t": "心态；思维模式（复数）",
+    "en": "established sets of attitudes"
+  },
+  "differentiated": {
+    "p": "/ˌdɪfəˈrenʃieɪtɪd/",
+    "t": "区分；使不同",
+    "en": "distinguished or made distinct"
+  },
+  "demonises": {
+    "p": "/ˈdiːmənaɪzɪz/",
+    "t": "妖魔化（第三人称单数）",
+    "en": "portrays as evil or threatening"
+  },
+  "characterise": {
+    "p": "/ˈkærəktəraɪz/",
+    "t": "描绘…的特征；以…为特征",
+    "en": "to describe the distinctive nature of"
+  },
+  "glamourising": {
+    "p": "/ˈɡlæməraɪzɪŋ/",
+    "t": "使有魅力；美化",
+    "en": "making something seem attractive or exciting"
+  },
+  "decrying": {
+    "p": "/dɪˈkraɪɪŋ/",
+    "t": "谴责；公开反对",
+    "en": "publicly denouncing"
+  },
+  "defeatism": {
+    "p": "/dɪˈfiːtɪzəm/",
+    "t": "失败主义",
+    "en": "acceptance of defeat without resistance"
+  },
+  "lanasololife": {
+    "p": "/ˌlɑːnəˌsəʊləʊˈlaɪf/",
+    "t": "（专有名词，无通用释义）",
+    "en": "proper noun; no standard dictionary meaning"
+  },
+  "bidding": {
+    "p": "/ˈbɪdɪŋ/",
+    "t": "出价；投标；吩咐",
+    "en": "the act of offering prices, or an order or command"
+  },
+  "flimsy": {
+    "p": "/ˈflɪmzi/",
+    "t": "脆弱的；薄弱的；站不住脚的",
+    "en": "thin and easily broken or damaged; weak and unconvincing"
+  },
+  "unproven": {
+    "p": "/ʌnˈpruːvn/",
+    "t": "未经证实的",
+    "en": "not demonstrated or established by evidence"
+  },
+  "hence": {
+    "p": "/hens/",
+    "t": "因此；从此",
+    "en": "for this reason; from this time"
+  },
+  "revolutionize": {
+    "p": "/ˌrevəˈluːʃənaɪz/",
+    "t": "彻底改变；引发革命",
+    "en": "to change something radically or completely"
+  },
+  "stigmatized": {
+    "p": "/ˈstɪɡmətaɪzd/",
+    "t": "被污名化的；受歧视的",
+    "en": "marked or treated as shameful or disgraceful"
+  },
+  "generic": {
+    "p": "/dʒəˈnerɪk/",
+    "t": "通用的；一般的；无商标的",
+    "en": "shared by or characteristic of a whole group; not specific or branded"
   }
 }
