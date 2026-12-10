@@ -78673,5 +78673,595 @@
     "p": "/dʒəˈnerɪk/",
     "t": "通用的；一般的；无商标的",
     "en": "shared by or characteristic of a whole group; not specific or branded"
+  },
+  "hackpocalypse": {
+    "p": "/ˌhækˈpɒkəlɪps/",
+    "t": "黑客大灾难",
+    "en": "a catastrophic large-scale hacking event"
+  },
+  "grinds": {
+    "p": "/ɡraɪndz/",
+    "t": "苦差事；磨碎",
+    "en": "tedious routine work; crushes into powder"
+  },
+  "smoothly": {
+    "p": "/ˈsmuːðli/",
+    "t": "顺利地；平滑地",
+    "en": "in a smooth, even, or effortless manner"
+  },
+  "fraying": {
+    "p": "/ˈfreɪɪŋ/",
+    "t": "磨损； fraying 变糟",
+    "en": "becoming worn, unraveling, or strained"
+  },
+  "refrigerators": {
+    "p": "/rɪˈfrɪdʒəreɪtəz/",
+    "t": "冰箱",
+    "en": "appliances for keeping food cold"
+  },
+  "heist": {
+    "p": "/haɪst/",
+    "t": "抢劫；盗窃",
+    "en": "a robbery or theft, often carefully planned"
+  },
+  "expose": {
+    "p": "/ɪkˈspəʊz/",
+    "t": "揭露；暴露",
+    "en": "to reveal or make something visible"
+  },
+  "chairman": {
+    "p": "/ˈtʃeəmən/",
+    "t": "主席；董事长",
+    "en": "the person presiding over a meeting or organization"
+  },
+  "hurricanestyle": {
+    "p": "/ˈhʌrɪkən staɪl/",
+    "t": "飓风式的",
+    "en": "in the manner of a hurricane; violently forceful"
+  },
+  "reborn": {
+    "p": "/ˌriːˈbɔːn/",
+    "t": "重生的",
+    "en": "born again; given new life"
+  },
+  "phoenix": {
+    "p": "/ˈfiːnɪks/",
+    "t": "凤凰",
+    "en": "a mythical bird that rises from its ashes"
+  },
+  "ashes": {
+    "p": "/ˈæʃɪz/",
+    "t": "灰烬",
+    "en": "the powdery residue left after burning"
+  },
+  "inconveniences": {
+    "p": "/ˌɪnkənˈviːniənsɪz/",
+    "t": "不便",
+    "en": "things that cause trouble or difficulty"
+  },
+  "backlog": {
+    "p": "/ˈbæklɒɡ/",
+    "t": "积压；待办事项",
+    "en": "an accumulation of unfinished work or orders"
+  },
+  "arson": {
+    "p": "/ˈɑːsn/",
+    "t": "纵火",
+    "en": "the criminal act of deliberately setting fire"
+  },
+  "cryptography": {
+    "p": "/krɪpˈtɒɡrəfi/",
+    "t": "密码学",
+    "en": "the practice of secure communication via codes"
+  },
+  "rumours": {
+    "p": "/ˈruːməz/",
+    "t": "谣言",
+    "en": "unverified stories circulating among people"
+  },
+  "interrupt": {
+    "p": "/ˌɪntəˈrʌpt/",
+    "t": "打断；中断",
+    "en": "to break the continuity of something"
+  },
+  "cryptographer": {
+    "p": "/krɪpˈtɒɡrəfə/",
+    "t": "密码学家",
+    "en": "a person who writes or studies codes"
+  },
+  "attackers": {
+    "p": "/əˈtækəz/",
+    "t": "攻击者",
+    "en": "people or things that attack"
+  },
+  "supermarkets": {
+    "p": "/ˈsuːpəmɑːkɪts/",
+    "t": "超市",
+    "en": "large self-service grocery stores"
+  },
+  "backdoor": {
+    "p": "/ˈbækdɔː/",
+    "t": "后门；秘密入口",
+    "en": "a secret or unauthorized means of access"
+  },
+  "supercharged": {
+    "p": "/ˈsuːpətʃɑːdʒd/",
+    "t": "增压的；增强的",
+    "en": "made more powerful or intense"
+  },
+  "unpatchable": {
+    "p": "/ʌnˈpætʃəbl/",
+    "t": "无法修补的",
+    "en": "impossible to fix or patch"
+  },
+  "inexpensive": {
+    "p": "/ˌɪnɪkˈspensɪv/",
+    "t": "廉价的",
+    "en": "not costing much; cheap"
+  },
+  "ditching": {
+    "p": "/ˈdɪtʃɪŋ/",
+    "t": "抛弃；丢弃",
+    "en": "getting rid of or abandoning something"
+  },
+  "twofactor": {
+    "p": "/ˌtuːˈfæktə/",
+    "t": "双因素",
+    "en": "involving two forms of authentication"
+  },
+  "backpacks": {
+    "p": "/ˈbækpæks/",
+    "t": "背包",
+    "en": "bags carried on the back"
+  },
+  "contingency": {
+    "p": "/kənˈtɪndʒənsi/",
+    "t": "应急；偶发事件",
+    "en": "a possible future event to be prepared for"
+  },
+  "chill": {
+    "p": "/tʃɪl/",
+    "t": "寒冷；使冷却；放松",
+    "en": "coldness; to make cold; to relax"
+  },
+  "quenches": {
+    "p": "/ˈkwentʃɪz/",
+    "t": "解渴；熄灭",
+    "en": "satisfies thirst; extinguishes"
+  },
+  "thirst": {
+    "p": "/θɜːst/",
+    "t": "口渴；渴望",
+    "en": "feeling of needing to drink; strong desire"
+  },
+  "sleek": {
+    "p": "/sliːk/",
+    "t": "光滑的；时髦的",
+    "en": "smooth and glossy; stylish"
+  },
+  "citystate": {
+    "p": "/ˈsɪti steɪt/",
+    "t": "城邦",
+    "en": "an independent city that is also a state"
+  },
+  "dishwater": {
+    "p": "/ˈdɪʃwɔːtə/",
+    "t": "洗碗水；淡而无味的液体",
+    "en": "water used for washing dishes; weak tasteless liquid"
+  },
+  "purged": {
+    "p": "/pɜːdʒd/",
+    "t": "清除；净化",
+    "en": "removed unwanted things; cleansed"
+  },
+  "cleanest": {
+    "p": "/ˈkliːnɪst/",
+    "t": "最干净的",
+    "en": "most free from dirt"
+  },
+  "waterstressed": {
+    "p": "/ˈwɔːtə strest/",
+    "t": "缺水的",
+    "en": "suffering from water shortage"
+  },
+  "freshwater": {
+    "p": "/ˈfreʃwɔːtə/",
+    "t": "淡水",
+    "en": "water that is not salty"
+  },
+  "purified": {
+    "p": "/ˈpjʊərɪfaɪd/",
+    "t": "净化的",
+    "en": "made pure by removing contaminants"
+  },
+  "climateresilient": {
+    "p": "/ˈklaɪmət rɪˈzɪliənt/",
+    "t": "气候适应力强的",
+    "en": "able to withstand climate change effects"
+  },
+  "safesttodrink": {
+    "p": "/ˈseɪfɪst tə drɪŋk/",
+    "t": "最适合饮用的",
+    "en": "most safe for drinking"
+  },
+  "euphemisms": {
+    "p": "/ˈjuːfəmɪzəmz/",
+    "t": "委婉语",
+    "en": "mild words used in place of harsh ones"
+  },
+  "pejoratives": {
+    "p": "/pɪˈdʒɒrətɪvz/",
+    "t": "贬义词",
+    "en": "words expressing disapproval or contempt"
+  },
+  "toilettotap": {
+    "p": "/ˈtɔɪlɪt tə tæp/",
+    "t": "从厕所到水龙头（的循环）",
+    "en": "from toilet to tap (water recycling)"
+  },
+  "perfected": {
+    "p": "/pəˈfektɪd/",
+    "t": "使完美",
+    "en": "made perfect or flawless"
+  },
+  "drinkable": {
+    "p": "/ˈdrɪŋkəbl/",
+    "t": "可饮用的",
+    "en": "suitable for drinking"
+  },
+  "sewerage": {
+    "p": "/ˈsuːərɪdʒ/",
+    "t": "污水系统；污水处理",
+    "en": "system of sewers; sewage"
+  },
+  "cleaned": {
+    "p": "/kliːnd/",
+    "t": "清洁过的",
+    "en": "made clean"
+  },
+  "runoff": {
+    "p": "/ˈrʌnɒf/",
+    "t": "径流",
+    "en": "water that flows over the ground surface"
+  },
+  "gross": {
+    "p": "/ɡrəʊs/",
+    "t": "恶心的；总的",
+    "en": "disgusting; total"
+  },
+  "watergobbling": {
+    "p": "/ˈwɔːtə ɡɒblɪŋ/",
+    "t": "大量耗水的",
+    "en": "consuming large amounts of water"
+  },
+  "sitcom": {
+    "p": "/ˈsɪtkɒm/",
+    "t": "情景喜剧",
+    "en": "situation comedy"
+  },
+  "glitzy": {
+    "p": "/ˈɡlɪtsi/",
+    "t": "浮华耀眼的",
+    "en": "showy and flashy"
+  },
+  "uncapped": {
+    "p": "/ʌnˈkæpt/",
+    "t": "无上限的；开盖的",
+    "en": "without a cap or limit"
+  },
+  "minibottles": {
+    "p": "/ˈmɪni bɒtlz/",
+    "t": "小瓶",
+    "en": "small bottles"
+  },
+  "goodie": {
+    "p": "/ˈɡʊdi/",
+    "t": "好东西；糖果",
+    "en": "something attractive or desirable; treat"
+  },
+  "thentrade": {
+    "p": "/ðen treɪd/",
+    "t": "随后交易",
+    "en": "then trade"
+  },
+  "patriotic": {
+    "p": "/ˌpætriˈɒtɪk/",
+    "t": "爱国的",
+    "en": "showing love for one's country"
+  },
+  "overseeing": {
+    "p": "/ˌəʊvəˈsiːɪŋ/",
+    "t": "监督",
+    "en": "supervising"
+  },
+  "purification": {
+    "p": "/ˌpjʊərɪfɪˈkeɪʃn/",
+    "t": "净化",
+    "en": "process of making pure"
+  },
+  "ultrafiltration": {
+    "p": "/ˌʌltrəfɪlˈtreɪʃn/",
+    "t": "超滤",
+    "en": "filtration through very fine membranes"
+  },
+  "streamlined": {
+    "p": "/ˈstriːmlaɪnd/",
+    "t": "精简高效的；流线型的",
+    "en": "made simpler and more efficient; aerodynamic"
+  },
+  "sewer": {
+    "p": "/ˈsuːə/",
+    "t": "下水道",
+    "en": "underground pipe for waste water"
+  },
+  "filtering": {
+    "p": "/ˈfɪltərɪŋ/",
+    "t": "过滤",
+    "en": "passing liquid through a filter"
+  },
+  "zapped": {
+    "p": "/zæpt/",
+    "t": "电击；迅速处理",
+    "en": "destroyed or treated with a sudden burst of energy"
+  },
+  "trailblazing": {
+    "p": "/ˈtreɪlbleɪzɪŋ/",
+    "t": "开创性的",
+    "en": "pioneering; innovative"
+  },
+  "handles": {
+    "p": "/ˈhændlz/",
+    "t": "处理；把手",
+    "en": "deals with; grips"
+  },
+  "reorganized": {
+    "p": "/riːˈɔːɡənaɪzd/",
+    "t": "重组",
+    "en": "arranged in a new way"
+  },
+  "rainwater": {
+    "p": "/ˈreɪnwɔːtə/",
+    "t": "雨水",
+    "en": "water that falls as rain"
+  },
+  "stormwater": {
+    "p": "/ˈstɔːmwɔːtə/",
+    "t": "雨水径流",
+    "en": "rainwater from storms, esp. as runoff"
+  },
+  "onestop": {
+    "p": "/ˈwʌn stɒp/",
+    "t": "一站式的",
+    "en": "providing everything in one place"
+  },
+  "approving": {
+    "p": "/əˈpruːvɪŋ/",
+    "t": "赞成的",
+    "en": "showing agreement or acceptance"
+  },
+  "touches": {
+    "p": "/ˈtʌtʃɪz/",
+    "t": "接触；点缀",
+    "en": "light contacts; small additions"
+  },
+  "keeper": {
+    "p": "/ˈkiːpə/",
+    "t": "值得保留的东西；看守人",
+    "en": "something worth keeping; a guardian"
+  },
+  "certifying": {
+    "p": "/ˈsɜːtɪfaɪɪŋ/",
+    "t": "认证",
+    "en": "officially confirming or declaring"
+  },
+  "halal": {
+    "p": "/hæˈlɑːl/",
+    "t": "清真的",
+    "en": "permitted under Islamic law"
+  },
+  "trips": {
+    "p": "/trɪps/",
+    "t": "旅行；绊倒",
+    "en": "journeys; stumbles"
+  },
+  "thenprime": {
+    "p": "/ðen praɪm/",
+    "t": "随后使准备好",
+    "en": "then prepare or prime"
+  },
+  "minibottle": {
+    "p": "/ˈmɪni bɒtl/",
+    "t": "小瓶",
+    "en": "small bottle"
+  },
+  "gulped": {
+    "p": "/ɡʌlpt/",
+    "t": "大口吞饮",
+    "en": "swallowed quickly in large amounts"
+  },
+  "animatedly": {
+    "p": "/ˈænɪmeɪtɪdli/",
+    "t": "生气勃勃地",
+    "en": "in a lively manner"
+  },
+  "blueprint": {
+    "p": "/ˈbluːprɪnt/",
+    "t": "蓝图；计划",
+    "en": "detailed plan or design"
+  },
+  "powerhouse": {
+    "p": "/ˈpaʊəhaʊs/",
+    "t": "强大的力量；动力源",
+    "en": "a source of great energy or power"
+  },
+  "quintillion": {
+    "p": "/kwɪnˈtɪljən/",
+    "t": "百亿亿（10^18）",
+    "en": "a very large number (10^18)"
+  },
+  "meandering": {
+    "p": "/miˈændərɪŋ/",
+    "t": "蜿蜒的",
+    "en": "winding; following a curving course"
+  },
+  "cupful": {
+    "p": "/ˈkʌpfʊl/",
+    "t": "一杯的量",
+    "en": "as much as a cup holds"
+  },
+  "finetunes": {
+    "p": "/ˌfaɪnˈtjuːnz/",
+    "t": "微调",
+    "en": "makes small adjustments"
+  },
+  "notyucky": {
+    "p": "/nɒt ˈjʌki/",
+    "t": "不难喝的",
+    "en": "not disgusting"
+  },
+  "backward": {
+    "p": "/ˈbækwəd/",
+    "t": "向后的；落后的",
+    "en": "toward the back; less advanced"
+  },
+  "shuttering": {
+    "p": "/ˈʃʌtərɪŋ/",
+    "t": "关闭；停业",
+    "en": "closing down"
+  },
+  "ridiculed": {
+    "p": "/ˈrɪdɪkjuːld/",
+    "t": "嘲笑",
+    "en": "mocked; made fun of"
+  },
+  "flushing": {
+    "p": "/ˈflʌʃɪŋ/",
+    "t": "冲洗",
+    "en": "cleaning with a flow of water"
+  },
+  "ritzy": {
+    "p": "/ˈrɪtsi/",
+    "t": "豪华的",
+    "en": "luxurious; elegant"
+  },
+  "unseemly": {
+    "p": "/ʌnˈsiːmli/",
+    "t": "不体面的",
+    "en": "improper; inappropriate"
+  },
+  "pricier": {
+    "p": "/ˈpraɪsiə/",
+    "t": "更贵的",
+    "en": "more expensive"
+  },
+  "energyintensive": {
+    "p": "/ˈenədʒi ɪnˈtensɪv/",
+    "t": "能源密集型的",
+    "en": "requiring a lot of energy"
+  },
+  "desalination": {
+    "p": "/ˌdiːsælɪˈneɪʃn/",
+    "t": "海水淡化",
+    "en": "removal of salt from water"
+  },
+  "homeopathic": {
+    "p": "/ˌhəʊmiəˈpæθɪk/",
+    "t": "顺势疗法的；极微量的",
+    "en": "relating to homeopathy; extremely diluted"
+  },
+  "urine": {
+    "p": "/ˈjʊərɪn/",
+    "t": "尿液",
+    "en": "liquid waste from the body"
+  },
+  "reuse": {
+    "p": "/ˌriːˈjuːz/",
+    "t": "再利用",
+    "en": "use again"
+  },
+  "firstever": {
+    "p": "/ˈfɜːst ˈevə/",
+    "t": "史无前例的首次",
+    "en": "happening for the first time"
+  },
+  "straighttotap": {
+    "p": "/streɪt tə tæp/",
+    "t": "直通水龙头",
+    "en": "directly to the tap"
+  },
+  "capitulation": {
+    "p": "/kəˌpɪtʃuˈleɪʃn/",
+    "t": "投降；屈服",
+    "en": "surrender; giving in"
+  },
+  "quench": {
+    "p": "/kwentʃ/",
+    "t": "解渴；熄灭",
+    "en": "satisfy thirst; extinguish"
+  },
+  "drained": {
+    "p": "/dreɪnd/",
+    "t": "排干的；精疲力竭的",
+    "en": "emptied of liquid; exhausted"
+  },
+  "reservoirs": {
+    "p": "/ˈrezəvwɑːz/",
+    "t": "水库；储备",
+    "en": "artificial lakes for storing water; reserves"
+  },
+  "semiconductor": {
+    "p": "/ˌsemikənˈdʌktə/",
+    "t": "半导体",
+    "en": "material with conductivity between conductor and insulator"
+  },
+  "sewageturneddrinking": {
+    "p": "/ˈsuːɪdʒ tɜːnd ˈdrɪŋkɪŋ/",
+    "t": "污水转化的饮用水",
+    "en": "drinking water made from sewage"
+  },
+  "primal": {
+    "p": "/ˈpraɪml/",
+    "t": "原始的；根本的",
+    "en": "primitive; fundamental"
+  },
+  "cyclical": {
+    "p": "/ˈsaɪklɪkl/",
+    "t": "循环的",
+    "en": "occurring in cycles"
+  },
+  "clings": {
+    "p": "/klɪŋz/",
+    "t": "紧贴；坚持",
+    "en": "holds on tightly; sticks"
+  },
+  "wasteful": {
+    "p": "/ˈweɪstfl/",
+    "t": "浪费的",
+    "en": "using more than necessary"
+  },
+  "tasteless": {
+    "p": "/ˈteɪstləs/",
+    "t": "无味的；没品位的",
+    "en": "having no flavor; lacking good taste"
+  },
+  "brewed": {
+    "p": "/bruːd/",
+    "t": "冲泡；酿造",
+    "en": "made by steeping or fermenting"
+  },
+  "raved": {
+    "p": "/reɪvd/",
+    "t": "狂热赞扬；胡言乱语",
+    "en": "spoke wildly or with great enthusiasm"
+  },
+  "discretion": {
+    "p": "/dɪˈskreʃn/",
+    "t": "谨慎；自行决定权",
+    "en": "careful judgment; freedom to decide"
+  },
+  "trafficclogged": {
+    "p": "/ˈtræfɪk klɒɡd/",
+    "t": "交通拥堵的",
+    "en": "congested with traffic"
   }
 }
