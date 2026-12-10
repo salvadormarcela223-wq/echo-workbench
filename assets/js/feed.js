@@ -31,22 +31,44 @@
     window.SEED_READINGS = (Array.isArray(j.readings) && j.readings.length) ? j.readings : (window.SEED_READINGS || []);
     window.SEED_DIALOGS = (Array.isArray(j.dialogs) && j.dialogs.length) ? j.dialogs : (window.SEED_DIALOGS || []);
 
-    // 关键：拉到新数据后立刻持久化到 localStorage，确保刷新后不丢失
-    if (S.save) S.save(true);
+    // 注意：这里不再把全量内容写进浏览器本地存储。
+    // 内容本就在云端、每次打开都会重新拉取，存本地只会把浏览器撑爆（历史故障根因）；
+    // 页面刷新由 app.js 在 Feed.load() 完成后统一 rerender。
+  }
+
+  /* 断网/云端临时打不开时的兜底：内存里放一份内置情报，保证页面不是空白。
+     判据是「有没有云端内容」，而不是「数组是否为空」——否则只剩几条手加条目时会误判成加载成功。
+     只放内存、不写本地存储，所以不会重新占地方。 */
+  function fallbackSeed() {
+    const S = window.Store;
+    if (!S) return;
+    let touched = false;
+    const hasFeedN = (S.s.news || []).some(x => x && !x.custom);
+    const hasFeedI = (S.s.insights || []).some(x => x && !x.custom);
+    if (!hasFeedN && window.SEED_NEWS) {
+      S.s.news = window.SEED_NEWS.slice().concat((S.s.news || []).filter(x => x && x.custom));
+      touched = true;
+    }
+    if (!hasFeedI && window.SEED_INSIGHTS) {
+      S.s.insights = window.SEED_INSIGHTS.slice().concat((S.s.insights || []).filter(x => x && x.custom));
+      touched = true;
+    }
+    if (touched && window.rerender) { window.rerender(); }
   }
 
   async function load() {
     if (typeof fetch === 'undefined') return false;
     try {
       const r = await fetch(URL + (URL.indexOf('?') >= 0 ? '&' : '?') + 't=' + Date.now(), { cache: 'no-store' });
-      if (!r.ok) { console.warn('[feed] 返回', r.status); return false; }
+      if (!r.ok) { console.warn('[feed] 返回', r.status); fallbackSeed(); return false; }
       const j = await r.json();
-      if (!j || typeof j !== 'object') { console.warn('[feed] 格式不正确'); return false; }
+      if (!j || typeof j !== 'object') { console.warn('[feed] 格式不正确'); fallbackSeed(); return false; }
       cache = j;
       apply(j);
       return true;
     } catch (e) {
       console.warn('[feed] 拉取失败，使用内置情报：', e && e.message);
+      fallbackSeed();
       return false;
     }
   }

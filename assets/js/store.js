@@ -6,7 +6,12 @@
 (function () {
   'use strict';
 
-  const KEY = 'echo_workbench_v1';
+  /* 本地仓库升级到 v2：只存「您自己的数据」（待办/单词/灵感/阅读进度…）
+     和「您手动新增的条目」；每日抓取的公共内容不再落本地——
+     它本来就在云端、每次打开都会重新拉，存本地只是重复占地方，且会把浏览器撑爆。
+     换新键名，让浏览器里那份旧的大副本自然作废（v1 仅在首次启动时一次性搬家，搬完即清）。 */
+  const KEY = 'echo_workbench_v2';
+  const LEGACY_KEY = 'echo_workbench_v1';
   const CFG = 'echo_workbench_sync';
 
   const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
@@ -41,12 +46,57 @@
     return out;
   }
 
+  /* 只保留「用户自有内容」：吃 feed 来的公共条目（没有 custom 标记）一律不入本地仓库。
+     注意这里做浅拷贝，不深拷贝——避免每次保存时把几 MB 数组整体复制一遍。 */
+  function privateOnly(s) {
+    const src = s || {};
+    const out = {};
+    Object.keys(src).forEach(k => { out[k] = src[k]; });
+    ['news', 'insights'].forEach(k => {
+      const a = Array.isArray(src[k]) ? src[k] : [];
+      out[k] = a.filter(x => x && x.custom);
+    });
+    return out;
+  }
+
+  /* 首次启动：把旧仓库(v1)里的私人数据搬到新仓库(v2)，公共大数组直接丢弃。
+     搬家写成功之后才清掉旧键——旧键里那几 MB 正是撑爆浏览器的元凶。
+     任何一步失败都不会删数据，最多是这次没搬成、下次启动再试。 */
+  function migrateLegacy() {
+    let old = null;
+    try { old = localStorage.getItem(LEGACY_KEY); } catch (e) { return null; }
+    if (!old) return null;
+    let merged;
+    try {
+      merged = deepMerge(JSON.parse(JSON.stringify(DEFAULT)), privateOnly(JSON.parse(old)));
+    } catch (e) {
+      console.warn('旧本地数据读取失败，已跳过搬家', e);
+      return null;
+    }
+    try {
+      localStorage.setItem(KEY, JSON.stringify(privateOnly(merged)));
+      localStorage.removeItem(LEGACY_KEY);
+    } catch (e) {
+      // 空间仍不够：先腾空旧仓库，再写新仓库
+      try {
+        localStorage.removeItem(LEGACY_KEY);
+        localStorage.setItem(KEY, JSON.stringify(privateOnly(merged)));
+      } catch (e2) { console.warn('本地搬家写入失败', e2); }
+    }
+    return merged;
+  }
+
   let state = load();
 
   function load() {
+    let raw = null;
+    try { raw = localStorage.getItem(KEY); } catch (e) { raw = null; }
+    if (!raw) {
+      const migrated = migrateLegacy();
+      if (migrated) return migrated;
+      return JSON.parse(JSON.stringify(DEFAULT));
+    }
     try {
-      const raw = localStorage.getItem(KEY);
-      if (!raw) return JSON.parse(JSON.stringify(DEFAULT));
       return deepMerge(JSON.parse(JSON.stringify(DEFAULT)), JSON.parse(raw));
     } catch (e) {
       console.warn('本地数据解析失败，已重置', e);
@@ -58,7 +108,8 @@
   function persist(silent) {
     state.updatedAt = Date.now();
     try {
-      localStorage.setItem(KEY, JSON.stringify(state));
+      // 只写私人内容，公共 feed 不进本地仓库（这是这次根治的关键）
+      localStorage.setItem(KEY, JSON.stringify(privateOnly(state)));
     } catch (e) {
       console.error('本地保存失败', e);
       window.dispatchEvent(new CustomEvent('store:error', { detail: '本地存储写入失败，可能空间已满' }));
@@ -87,7 +138,9 @@
     const arrKeys = ['words', 'todos', 'logs', 'muses', 'sparks', 'news', 'insights'];
     arrKeys.forEach(k => {
       const la = Array.isArray(l[k]) ? l[k] : [];
-      const ra = Array.isArray(r[k]) ? r[k] : [];
+      // 公共内容不参与云端合并：news/insights 只合并用户手动新增(custom)的条目，
+      // 避免另一台设备把旧的一大包 feed 灌回来、覆盖掉当前最新内容。
+      const ra = (Array.isArray(r[k]) ? r[k] : []).filter(x => x && ((k !== 'news' && k !== 'insights') || x.custom));
       const keyOf = k === 'words' ? (x => String(x.w || '').toLowerCase()) : (x => x.id);
       const map = new Map();
       la.forEach(x => { if (keyOf(x)) map.set(keyOf(x), x); });
@@ -149,7 +202,8 @@
       try {
         let remote = null;
         try { remote = await this.fetchRemote(c); } catch (e) { /* 云端不存在或读取失败：直接上传本地 */ }
-        const payload = JSON.stringify(remote ? mergeState(state, remote) : state);
+        // 上传也只带私人数据：Gist 里不再传那几 MB 公共内容
+        const payload = JSON.stringify(privateOnly(remote ? mergeState(state, remote) : state));
         if (c.mode === 'gist') {
           if (!c.gistId || !c.token) throw new Error('缺少 Gist ID 或 Token');
           const r = await fetch('https://api.github.com/gists/' + c.gistId, {
@@ -190,7 +244,7 @@
           return false;
         }
         state = mergeState(state, remote);
-        localStorage.setItem(KEY, JSON.stringify(state));
+        try { localStorage.setItem(KEY, JSON.stringify(privateOnly(state))); } catch (e) { /* 空间不足就跳过，下次保存再试 */ }
         window.dispatchEvent(new CustomEvent('store:change'));
         const n = loadCfg(); n.last = Date.now(); saveCfg(n);
         this.status('ok', '已拉取云端数据');
@@ -271,7 +325,12 @@
   window.addEventListener('storage', e => {
     if (e.key === KEY && e.newValue) {
       try {
+        // 别的标签页只可能改到私人数据；当前页已拉到的公共内容不能被冲掉
+        const keepN = (state.news || []).filter(x => x && !x.custom);
+        const keepI = (state.insights || []).filter(x => x && !x.custom);
         state = deepMerge(JSON.parse(JSON.stringify(DEFAULT)), JSON.parse(e.newValue));
+        state.news = keepN.concat(state.news || []);
+        state.insights = keepI.concat(state.insights || []);
         window.dispatchEvent(new CustomEvent('store:change'));
       } catch (err) { /* ignore */ }
     }
