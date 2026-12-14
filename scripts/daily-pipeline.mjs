@@ -75,14 +75,17 @@ function tryRun(cmd, label) {
     console.log('⚠️ 同步线上版本失败（不影响抓取，但可能在本机旧底子运行）：' + ((e && e.message) || e));
   }
 
-  // 1. 三版块一起抓取 → 暂存草稿（news 行业资讯 / insights 专业提升 / readings 英语阅读，均每日更新）
+  // 1. 两个版块抓取 → 暂存草稿（news 行业资讯 / insights 专业提升）。
+  //    英语阅读已于 2026-12-14 按用户明确要求停止每日更新：
+  //    - 不再抓取、不再调用 DeepSeek 翻译、不再烧 token；
+  //    - 已有阅读池（历史全量 276 篇）原样保留，fetch-news/insights 写入草稿时会带上，绝不被删/被挤掉。
   //    各版块独立抓取：任一块失败只跳过该块，不再因单点故障冻结整站更新
   tryRun('node scripts/fetch-news.mjs --write', '行业资讯抓取');
   // 微信行业资讯通道为已知死通道（搜狗反爬全拦，永远 0 条），且每词重试等待会让整条流水线卡 50+ 分钟；
   // 已禁用，待找到可用抓取方式再恢复。禁用不损失任何覆盖（该通道向来贡献 0 条）。
   // tryRun('node scripts/fetch-wechat.mjs --write', '微信行业资讯抓取');
   tryRun('node scripts/fetch-insights.mjs --write', '专业提升抓取');
-  tryRun('node scripts/fetch-readings.mjs --draft' + (DRY ? ' --dry' : ''), '英语阅读抓取');
+  // 【2026-12-14 停更】tryRun('node scripts/fetch-readings.mjs --draft' + (DRY ? ' --dry' : ''), '英语阅读抓取');
 
   // 1b. 专业文献专属处理（唯一定本 v5）：只作用于 4 个专业文献源，其余条目原样不动。
   //     三类准入 → 全文核对 → 全文精读 / 题录两路。内部会调用 DeepSeek，故 --dry（零 token 编排验证）时跳过。

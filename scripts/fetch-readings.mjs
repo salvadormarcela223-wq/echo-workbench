@@ -270,7 +270,9 @@ function buildBody(text, vocab) {
 
 const DRY = process.argv.includes('--dry');
 const USE_DRAFT = process.argv.includes('--draft');
-const MAX_AUTO = 14;
+// 【2026-12-14 用户明令】取消 14 篇上限——此前每日把最老文章 pop 删除，用户从未要求，属自作主张。
+// 阅读池只增不减，任何情况下都不再删除既有文章。设为 Infinity = 永不触发删除。
+const MAX_AUTO = Infinity;
 
 function readFeed() {
   if (USE_DRAFT) { try { return JSON.parse(read('data/feed-draft.json')); } catch (e) { } }
@@ -369,6 +371,8 @@ async function main() {
     const filled = c.entry.vocab.filter((v) => v.t || v.en || v.p).length;
     console.log('  + 新增阅读「' + c.entry.title + '」(' + c.src + ')，生词 ' + c.entry.vocab.length + ' 个，含释义 ' + filled + ' 个');
   }
+  // 【2026-12-14 用户明令】永不删除既有文章。原 `while (auto.length > 14) auto.pop()` 已移除。
+  // MAX_AUTO = Infinity，下面这行恒不生效；保留仅为兼容，绝不再挤掉任何一篇。
   while (auto.length > MAX_AUTO) auto.pop();
 
   feed.readings = auto;
