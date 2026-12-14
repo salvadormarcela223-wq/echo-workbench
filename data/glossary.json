@@ -79263,5 +79263,515 @@
     "p": "/ˈtræfɪk klɒɡd/",
     "t": "交通拥堵的",
     "en": "congested with traffic"
+  },
+  "grandmothers": {
+    "p": "/ˈɡrænˌmʌðəz/",
+    "t": "祖母们，外祖母们",
+    "en": "mothers of one's parents"
+  },
+  "relation": {
+    "p": "/rɪˈleɪʃn/",
+    "t": "关系；亲属",
+    "en": "a connection or relative"
+  },
+  "maternity": {
+    "p": "/məˈtɜːnəti/",
+    "t": "母性；产科",
+    "en": "motherhood or pregnancy care"
+  },
+  "chimera": {
+    "p": "/kaɪˈmɪərə/",
+    "t": "嵌合体；幻想",
+    "en": "an organism with mixed cells; an illusion"
+  },
+  "foetus": {
+    "p": "/ˈfiːtəs/",
+    "t": "胎儿",
+    "en": "an unborn offspring"
+  },
+  "ovaries": {
+    "p": "/ˈəʊvəriz/",
+    "t": "卵巢（复数）",
+    "en": "female reproductive organs"
+  },
+  "recounts": {
+    "p": "/rɪˈkaʊnts/",
+    "t": "叙述；重新计数",
+    "en": "narrates or counts again"
+  },
+  "shortlisted": {
+    "p": "/ˈʃɔːtlɪstɪd/",
+    "t": "列入候选名单",
+    "en": "selected for a final list"
+  },
+  "overturning": {
+    "p": "/ˌəʊvəˈtɜːnɪŋ/",
+    "t": "推翻；翻转",
+    "en": "reversing or turning over"
+  },
+  "millenniaold": {
+    "p": "/mɪˈleniə əʊld/",
+    "t": "千年之久的",
+    "en": "thousands of years old"
+  },
+  "destiny": {
+    "p": "/ˈdestəni/",
+    "t": "命运",
+    "en": "fate or predetermined future"
+  },
+  "firebreathing": {
+    "p": "/ˈfaɪəˌbriːðɪŋ/",
+    "t": "喷火的",
+    "en": "breathing fire"
+  },
+  "goats": {
+    "p": "/ɡəʊts/",
+    "t": "山羊（复数）",
+    "en": "horned ruminant animals"
+  },
+  "snake": {
+    "p": "/sneɪk/",
+    "t": "蛇",
+    "en": "a long legless reptile"
+  },
+  "marrow": {
+    "p": "/ˈmærəʊ/",
+    "t": "骨髓；精华",
+    "en": "soft tissue in bones; essence"
+  },
+  "alibi": {
+    "p": "/ˈæləbaɪ/",
+    "t": "不在场证明",
+    "en": "a claim of being elsewhere"
+  },
+  "lineages": {
+    "p": "/ˈlɪniɪdʒɪz/",
+    "t": "血统，世系",
+    "en": "lines of descent"
+  },
+  "miscarried": {
+    "p": "/ˌmɪsˈkærid/",
+    "t": "流产；失败",
+    "en": "had a miscarriage; failed"
+  },
+  "chimerism": {
+    "p": "/kaɪˈmɪərɪzəm/",
+    "t": "嵌合现象",
+    "en": "condition of having mixed cell populations"
+  },
+  "chimeric": {
+    "p": "/kaɪˈmɪərɪk/",
+    "t": "嵌合的；幻想的",
+    "en": "relating to a chimera"
+  },
+  "greatgreatgrandmother": {
+    "p": "/ˌɡreɪtˌɡreɪtˈɡrænˌmʌðə/",
+    "t": "曾曾祖母",
+    "en": "mother of one's great-grandparent"
+  },
+  "freak": {
+    "p": "/friːk/",
+    "t": "怪胎；异常的",
+    "en": "an abnormal person or thing"
+  },
+  "rheumatology": {
+    "p": "/ˌruːməˈtɒlədʒi/",
+    "t": "风湿病学",
+    "en": "study of rheumatic diseases"
+  },
+  "hitchhikers": {
+    "p": "/ˈhɪtʃhaɪkəz/",
+    "t": "搭便车者；搭车客",
+    "en": "people who hitch rides"
+  },
+  "nonself": {
+    "p": "/ˌnɒnˈself/",
+    "t": "非自身",
+    "en": "not belonging to the self"
+  },
+  "newsworthy": {
+    "p": "/ˈnjuːzwɜːði/",
+    "t": "有新闻价值的",
+    "en": "interesting enough to report"
+  },
+  "parentage": {
+    "p": "/ˈpeərəntɪdʒ/",
+    "t": "出身，血统",
+    "en": "origin or ancestry"
+  },
+  "forensic": {
+    "p": "/fəˈrensɪk/",
+    "t": "法医的；法庭的",
+    "en": "relating to legal investigation"
+  },
+  "miscarriage": {
+    "p": "/ˌmɪsˈkærɪdʒ/",
+    "t": "流产；失败",
+    "en": "loss of a fetus; failure"
+  },
+  "wrongly": {
+    "p": "/ˈrɒŋli/",
+    "t": "错误地",
+    "en": "incorrectly or unjustly"
+  },
+  "attentiongrabbing": {
+    "p": "/əˈtenʃnˌɡræbɪŋ/",
+    "t": "引人注目的",
+    "en": "attracting notice"
+  },
+  "centred": {
+    "p": "/ˈsentəd/",
+    "t": "以…为中心的",
+    "en": "focused or placed in the middle"
+  },
+  "defences": {
+    "p": "/dɪˈfensɪz/",
+    "t": "防御（复数）",
+    "en": "means of protection"
+  },
+  "colonise": {
+    "p": "/ˈkɒlənaɪz/",
+    "t": "殖民；定植",
+    "en": "settle in or inhabit"
+  },
+  "congregate": {
+    "p": "/ˈkɒŋɡrɪɡeɪt/",
+    "t": "聚集",
+    "en": "gather together"
+  },
+  "hepatitis": {
+    "p": "/ˌhepəˈtaɪtɪs/",
+    "t": "肝炎",
+    "en": "inflammation of the liver"
+  },
+  "pancreases": {
+    "p": "/ˈpæŋkriəsɪz/",
+    "t": "胰腺（复数）",
+    "en": "glands producing insulin"
+  },
+  "myocardial": {
+    "p": "/ˌmaɪəˈkɑːdiəl/",
+    "t": "心肌的",
+    "en": "relating to heart muscle"
+  },
+  "infarction": {
+    "p": "/ɪnˈfɑːkʃn/",
+    "t": "梗死",
+    "en": "tissue death from blocked blood supply"
+  },
+  "ejaculate": {
+    "p": "/iˈdʒækjuleɪt/",
+    "t": "射精；突然说出",
+    "en": "eject semen; exclaim"
+  },
+  "preeclampsia": {
+    "p": "/ˌpriːɪˈklæmpsiə/",
+    "t": "先兆子痫",
+    "en": "pregnancy complication with high blood pressure"
+  },
+  "accompanies": {
+    "p": "/əˈkʌmpəniz/",
+    "t": "伴随，陪同",
+    "en": "goes along with"
+  },
+  "occurrence": {
+    "p": "/əˈkʌrəns/",
+    "t": "发生；事件",
+    "en": "an event or instance"
+  },
+  "invaders": {
+    "p": "/ɪnˈveɪdəz/",
+    "t": "入侵者",
+    "en": "those who enter forcefully"
+  },
+  "lupus": {
+    "p": "/ˈluːpəs/",
+    "t": "狼疮",
+    "en": "an autoimmune disease"
+  },
+  "scleroderma": {
+    "p": "/ˌsklɪərəˈdɜːmə/",
+    "t": "硬皮病",
+    "en": "a hardening of the skin disease"
+  },
+  "reconfigure": {
+    "p": "/ˌriːkənˈfɪɡə/",
+    "t": "重新配置",
+    "en": "arrange differently"
+  },
+  "presenter": {
+    "p": "/prɪˈzentə/",
+    "t": "主持人；呈现者",
+    "en": "one who presents a show"
+  },
+  "devout": {
+    "p": "/dɪˈvaʊt/",
+    "t": "虔诚的",
+    "en": "deeply religious or devoted"
+  },
+  "dogmas": {
+    "p": "/ˈdɒɡməz/",
+    "t": "教条",
+    "en": "fixed beliefs laid down by authority"
+  },
+  "scaffolding": {
+    "p": "/ˈskæfəldɪŋ/",
+    "t": "脚手架；支撑结构",
+    "en": "temporary framework or supportive structure"
+  },
+  "spirituality": {
+    "p": "/ˌspɪrɪtʃuˈæləti/",
+    "t": "灵性",
+    "en": "concern with the soul or sacred matters"
+  },
+  "instill": {
+    "p": "/ɪnˈstɪl/",
+    "t": "灌输",
+    "en": "to gradually implant an idea or feeling"
+  },
+  "humanism": {
+    "p": "/ˈhjuːmənɪzəm/",
+    "t": "人文主义",
+    "en": "a system of thought focusing on human values"
+  },
+  "wretched": {
+    "p": "/ˈretʃɪd/",
+    "t": "悲惨的",
+    "en": "miserable or deeply unfortunate"
+  },
+  "deity": {
+    "p": "/ˈdeɪəti/",
+    "t": "神",
+    "en": "a god or divine being"
+  },
+  "flooded": {
+    "p": "/ˈflʌdɪd/",
+    "t": "被淹没的",
+    "en": "covered or overwhelmed with water or things"
+  },
+  "popes": {
+    "p": "/pəʊps/",
+    "t": "教皇（复数）",
+    "en": "the bishops of Rome, heads of the Catholic Church"
+  },
+  "valuing": {
+    "p": "/ˈvæljuːɪŋ/",
+    "t": "重视",
+    "en": "regarding as important or precious"
+  },
+  "humanists": {
+    "p": "/ˈhjuːmənɪsts/",
+    "t": "人文主义者",
+    "en": "adherents of humanism"
+  },
+  "nontheistic": {
+    "p": "/ˌnɒnθiːˈɪstɪk/",
+    "t": "非有神论的",
+    "en": "not believing in a personal god"
+  },
+  "congregational": {
+    "p": "/ˌkɒŋɡrɪˈɡeɪʃənl/",
+    "t": "会众的",
+    "en": "relating to a congregation or its governance"
+  },
+  "uplifting": {
+    "p": "/ʌpˈlɪftɪŋ/",
+    "t": "令人振奋的",
+    "en": "morally or emotionally elevating"
+  },
+  "facilitated": {
+    "p": "/fəˈsɪlɪteɪtɪd/",
+    "t": "促进的；使便利的",
+    "en": "made easier or helped to happen"
+  },
+  "prosociality": {
+    "p": "/ˌprəʊsəʊʃiˈæləti/",
+    "t": "亲社会性",
+    "en": "tendency to act in ways that benefit others"
+  },
+  "selfidentification": {
+    "p": "/ˌselfaɪˌdentɪfɪˈkeɪʃn/",
+    "t": "自我认同",
+    "en": "the act of identifying oneself with a group or trait"
+  },
+  "elevation": {
+    "p": "/ˌelɪˈveɪʃn/",
+    "t": "提升；高度",
+    "en": "the act of raising or being raised; moral uplift"
+  },
+  "nonviolent": {
+    "p": "/ˌnɒnˈvaɪələnt/",
+    "t": "非暴力的",
+    "en": "not using or involving violence"
+  },
+  "nobly": {
+    "p": "/ˈnəʊbli/",
+    "t": "高尚地",
+    "en": "in a noble or honorable manner"
+  },
+  "starry": {
+    "p": "/ˈstɑːri/",
+    "t": "繁星点点的",
+    "en": "full of or lit by stars"
+  },
+  "speck": {
+    "p": "/spek/",
+    "t": "微粒；小点",
+    "en": "a tiny spot or particle"
+  },
+  "facilitates": {
+    "p": "/fəˈsɪlɪteɪts/",
+    "t": "促进",
+    "en": "makes easier or helps bring about"
+  },
+  "virtuously": {
+    "p": "/ˈvɜːtʃuəsli/",
+    "t": "有德地",
+    "en": "in a morally good or righteous way"
+  },
+  "eliciting": {
+    "p": "/ɪˈlɪsɪtɪŋ/",
+    "t": "引出",
+    "en": "drawing out a response or reaction"
+  },
+  "scaffold": {
+    "p": "/ˈskæfəʊld/",
+    "t": "支架；脚手架",
+    "en": "a temporary supporting structure"
+  },
+  "admirable": {
+    "p": "/ˈædmərəbl/",
+    "t": "令人钦佩的",
+    "en": "deserving respect and approval"
+  },
+  "fiercely": {
+    "p": "/ˈfɪəsli/",
+    "t": "猛烈地；激烈地",
+    "en": "in a very strong or aggressive way"
+  },
+  "exemplars": {
+    "p": "/ɪɡˈzemplɑːz/",
+    "t": "典范",
+    "en": "outstanding models or examples"
+  },
+  "stargazing": {
+    "p": "/ˈstɑːɡeɪzɪŋ/",
+    "t": "观星",
+    "en": "the act of observing the stars"
+  },
+  "gorgeous": {
+    "p": "/ˈɡɔːdʒəs/",
+    "t": "华丽的；极美的",
+    "en": "very beautiful or attractive"
+  },
+  "prayers": {
+    "p": "/preəz/",
+    "t": "祈祷（复数）",
+    "en": "words addressed to a deity in worship"
+  },
+  "elicits": {
+    "p": "/ɪˈlɪsɪts/",
+    "t": "引出",
+    "en": "draws out a response"
+  },
+  "retrofit": {
+    "p": "/ˈretrəʊfɪt/",
+    "t": "改装；翻新",
+    "en": "to add new parts or features to something existing"
+  },
+  "prefabricated": {
+    "p": "/ˌpriːˈfæbrɪkeɪtɪd/",
+    "t": "预制的",
+    "en": "manufactured in sections beforehand"
+  },
+  "standin": {
+    "p": "/ˈstændɪn/",
+    "t": "替身；替代品",
+    "en": "a substitute or replacement"
+  },
+  "obsessively": {
+    "p": "/əbˈsesɪvli/",
+    "t": "痴迷地",
+    "en": "in an excessive, preoccupied manner"
+  },
+  "racking": {
+    "p": "/ˈrækɪŋ/",
+    "t": "使痛苦的",
+    "en": "causing great strain or torment"
+  },
+  "holistically": {
+    "p": "/həʊˈlɪstɪkli/",
+    "t": "整体地",
+    "en": "in a way that considers the whole"
+  },
+  "oversimplified": {
+    "p": "/ˌəʊvəˈsɪmplɪfaɪd/",
+    "t": "过于简化的",
+    "en": "made simpler than is accurate"
+  },
+  "kiddo": {
+    "p": "/ˈkɪdəʊ/",
+    "t": "小家伙（昵称）",
+    "en": "an affectionate term for a child"
+  },
+  "debugged": {
+    "p": "/ˌdiːˈbʌɡd/",
+    "t": "排除了故障的",
+    "en": "had errors found and removed"
+  },
+  "finetuned": {
+    "p": "/ˌfaɪnˈtjuːnd/",
+    "t": "微调的",
+    "en": "adjusted precisely for better performance"
+  },
+  "shiva": {
+    "p": "/ˈʃɪvə/",
+    "t": "湿婆；犹太教七日服丧期",
+    "en": "a Hindu god, or a Jewish mourning period"
+  },
+  "surrounds": {
+    "p": "/səˈraʊndz/",
+    "t": "包围",
+    "en": "encircles or encloses on all sides"
+  },
+  "aloneness": {
+    "p": "/əˈləʊnnəs/",
+    "t": "孤独",
+    "en": "the state of being alone"
+  },
+  "togetherness": {
+    "p": "/təˈɡeðənəs/",
+    "t": "团聚；亲密",
+    "en": "the state of being close together"
+  },
+  "disconnecting": {
+    "p": "/ˌdɪskəˈnektɪŋ/",
+    "t": "断开",
+    "en": "breaking a connection"
+  },
+  "detox": {
+    "p": "/ˈdiːtɒks/",
+    "t": "排毒",
+    "en": "the process of removing toxins"
+  },
+  "subvert": {
+    "p": "/səbˈvɜːt/",
+    "t": "颠覆",
+    "en": "to undermine or overthrow"
+  },
+  "crank": {
+    "p": "/kræŋk/",
+    "t": "曲柄；怪人",
+    "en": "a handle for turning, or an eccentric person"
+  },
+  "kiddos": {
+    "p": "/ˈkɪdəʊz/",
+    "t": "小家伙们（昵称）",
+    "en": "affectionate plural for children"
+  },
+  "mourning": {
+    "p": "/ˈmɔːnɪŋ/",
+    "t": "哀悼",
+    "en": "the expression of grief for someone's death"
   }
 }
